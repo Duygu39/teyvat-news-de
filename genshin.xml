@@ -1,5 +1,5 @@
 <?xml version='1.0' encoding='utf-8'?>
-<rss xmlns:media="http://search.yahoo.com/mrss/" version="2.0">
+<rss xmlns:media="http://search.yahoo.com/mrss/" xmlns:teyvat="https://github.com/Duygu39/teyvat-news-de" version="2.0">
   <channel>
     <title>Genshin Impact – Neuigkeiten (Deutsch)</title>
     <link>https://www.hoyolab.com</link>
@@ -8,668 +8,816 @@
     <lastBuildDate>Fri, 18 Dec 2026 09:00:07 GMT</lastBuildDate>
     <item>
       <title>Die Beitragsaktion der Talent-Kolumne von Version 7.3 beginnt! Teile deine Ansichten zu Levels, um Belohnungen zu gewinnen.</title>
-      <link>https://www.hoyolab.com/article/47857299</link>
+      <link>https://www.hoyolab.com/article/47857299?lang=de-de</link>
       <guid isPermaLink="true">https://www.hoyolab.com/article/47857299</guid>
       <pubDate>Fri, 18 Dec 2026 09:00:07 GMT</pubDate>
+      <teyvat:datum>18.12.2026</teyvat:datum>
       <author>HoYoLAB</author>
-      <description>&lt;img src="https://upload-os-bbs.hoyolab.com/upload/2026/12/18/f353e17ef6de39216c47d4498fb6e7ab_7528063882726565198.png?x-oss-process=image%2Fresize%2Cs_1000%2Fauto-orient%2C0%2Finterlace%2C1%2Fformat%2Cwebp%2Fquality%2Cq_70" alt="Artikelbild"&gt;&lt;p&gt;Hallo, Reisender! Version 7.3 ist jetzt verfügbar. Teile deine Ansichten zu Levels, um Urgestein und Arkane Keilsteine zu gewinnen! Aktionszeitraum 18. Dezember 2026 bis 26.…&lt;/p&gt;</description>
-      <media:thumbnail url="https://upload-os-bbs.hoyolab.com/upload/2026/12/18/f353e17ef6de39216c47d4498fb6e7ab_7528063882726565198.png?x-oss-process=image%2Fresize%2Cs_1000%2Fauto-orient%2C0%2Finterlace%2C1%2Fformat%2Cwebp%2Fquality%2Cq_70" />
+      <teyvat:bildquelle>Offizielles Artikelcover</teyvat:bildquelle>
+      <description>&lt;img src="https://upload-os-bbs.hoyolab.com/upload/2026/12/18/e7c68a152f792f1b8a992476c41222db_2783716598755532149.jpg" alt="Offizielles Artikelcover"&gt;&lt;p&gt;Version 7.3 ist jetzt verfügbar. Teile deine Ansichten zu Levels, um Urgestein und Arkane Keilsteine zu gewinnen! Aktionszeitraum 18. Dezember 2026 bis 26.&lt;/p&gt;</description>
+      <media:thumbnail url="https://upload-os-bbs.hoyolab.com/upload/2026/12/18/e7c68a152f792f1b8a992476c41222db_2783716598755532149.jpg" />
     </item>
     <item>
       <title>Discord Quest zu Version 7.3 von Genshin Impact</title>
-      <link>https://www.hoyolab.com/article/47832778</link>
+      <link>https://www.hoyolab.com/article/47832778?lang=de-de</link>
       <guid isPermaLink="true">https://www.hoyolab.com/article/47832778</guid>
       <pubDate>Wed, 16 Dec 2026 19:00:04 GMT</pubDate>
+      <teyvat:datum>16.12.2026</teyvat:datum>
       <author>HoYoLAB</author>
-      <description>&lt;img src="https://upload-os-bbs.hoyolab.com/upload/2026/12/16/0/6394b06d5f17831b8218b6680ec0691c_8281112813821735188.jpeg?x-oss-process=image%2Fresize%2Cs_1000%2Fauto-orient%2C0%2Finterlace%2C1%2Fformat%2Cwebp%2Fquality%2Cq_70" alt="Artikelbild"&gt;&lt;p&gt;Lieber Reisender, Version 7.3 von Genshin Impact „Die Welt, die sie liebt“ ist jetzt verfügbar und die Discord-Quest-Aktion ist auch in vollem Gange. Schließe den…&lt;/p&gt;</description>
-      <media:thumbnail url="https://upload-os-bbs.hoyolab.com/upload/2026/12/16/0/6394b06d5f17831b8218b6680ec0691c_8281112813821735188.jpeg?x-oss-process=image%2Fresize%2Cs_1000%2Fauto-orient%2C0%2Finterlace%2C1%2Fformat%2Cwebp%2Fquality%2Cq_70" />
+      <teyvat:bildquelle>Offizielles Artikelcover</teyvat:bildquelle>
+      <description>&lt;img src="https://upload-os-bbs.hoyolab.com/upload/2026/12/16/0/6394b06d5f17831b8218b6680ec0691c_1046822826782175857.jpeg" alt="Offizielles Artikelcover"&gt;&lt;p&gt;Version 7.3 von Genshin Impact „Die Welt, die sie liebt“ ist jetzt verfügbar und die Discord-Quest-Aktion ist auch in vollem Gange.&lt;/p&gt;</description>
+      <media:thumbnail url="https://upload-os-bbs.hoyolab.com/upload/2026/12/16/0/6394b06d5f17831b8218b6680ec0691c_1046822826782175857.jpeg" />
     </item>
     <item>
       <title>V7.3 Bekannte Probleme und Aktualisierung</title>
-      <link>https://www.hoyolab.com/article/47820217</link>
+      <link>https://www.hoyolab.com/article/47820217?lang=de-de</link>
       <guid isPermaLink="true">https://www.hoyolab.com/article/47820217</guid>
       <pubDate>Wed, 16 Dec 2026 09:05:03 GMT</pubDate>
+      <teyvat:datum>16.12.2026</teyvat:datum>
       <author>HoYoLAB</author>
-      <description>&lt;img src="https://upload-os-bbs.hoyolab.com/upload/2026/12/16/528c83bae7bd7e39cc0169a559693863_4564412105360082600.webp?x-oss-process=image%2Fresize%2Cs_1000%2Fauto-orient%2C0%2Finterlace%2C1%2Fformat%2Cwebp%2Fquality%2Cq_70" alt="Artikelbild"&gt;&lt;p&gt;Lieber Reisender, um allen ein besseres Spielerlebnis zu bieten, werden die Entwickler die Rückmeldungen der Reisenden ernst nehmen und das Spiel dementsprechend verbessern und anpassen…&lt;/p&gt;</description>
-      <media:thumbnail url="https://upload-os-bbs.hoyolab.com/upload/2026/12/16/528c83bae7bd7e39cc0169a559693863_4564412105360082600.webp?x-oss-process=image%2Fresize%2Cs_1000%2Fauto-orient%2C0%2Finterlace%2C1%2Fformat%2Cwebp%2Fquality%2Cq_70" />
+      <teyvat:bildquelle>Offizielles Artikelcover</teyvat:bildquelle>
+      <description>&lt;img src="https://upload-os-bbs.hoyolab.com/upload/2026/12/16/528c83bae7bd7e39cc0169a559693863_4564412105360082600.webp" alt="Offizielles Artikelcover"&gt;&lt;p&gt;um allen ein besseres Spielerlebnis zu bieten, werden die Entwickler die Rückmeldungen der Reisenden ernst nehmen und das Spiel dementsprechend verbessern und anpassen sowie bekannte…&lt;/p&gt;</description>
+      <media:thumbnail url="https://upload-os-bbs.hoyolab.com/upload/2026/12/16/528c83bae7bd7e39cc0169a559693863_4564412105360082600.webp" />
     </item>
     <item>
       <title>Aktion „Eine Untersuchung der Divergenz“: Herausforderung der Überprüfung von Unterschieden</title>
-      <link>https://www.hoyolab.com/article/47811355</link>
+      <link>https://www.hoyolab.com/article/47811355?lang=de-de</link>
       <guid isPermaLink="true">https://www.hoyolab.com/article/47811355</guid>
       <pubDate>Wed, 16 Dec 2026 04:00:07 GMT</pubDate>
+      <teyvat:datum>16.12.2026</teyvat:datum>
       <author>HoYoLAB</author>
-      <description>&lt;img src="https://upload-os-bbs.hoyolab.com/upload/2026/12/14/71ebbd319b812d2b1e316f51391145e5_160858502891836373.jpg" alt="Artikelbild"&gt;&lt;p&gt;- Aktionsbelohnungen - - Aktionszeitraum - 2026/12/18 10:00 Uhr bis 2026/12/28 03:59 Uhr - Teilnahmebedingungen - Abenteuerstufe 20 oder höher Abschließen des Archontenauftrags: Prolog –…&lt;/p&gt;</description>
+      <teyvat:bildquelle>Offizielles Artikelcover</teyvat:bildquelle>
+      <description>&lt;img src="https://upload-os-bbs.hoyolab.com/upload/2026/12/14/71ebbd319b812d2b1e316f51391145e5_160858502891836373.jpg" alt="Offizielles Artikelcover"&gt;&lt;p&gt;Aktionsbelohnungen - - Aktionszeitraum - 2026/12/18 10:00 Uhr bis 2026/12/28 03:59 Uhr - Teilnahmebedingungen - Abenteuerstufe 20 oder höher Abschließen des Archontenauftrags: Prolog – 3.&lt;/p&gt;</description>
       <media:thumbnail url="https://upload-os-bbs.hoyolab.com/upload/2026/12/14/71ebbd319b812d2b1e316f51391145e5_160858502891836373.jpg" />
     </item>
     <item>
       <title>Die zeitlich begrenzte Webaktion „Der eisige Winter neigt sich dem Ende zu“ ist jetzt verfügbar</title>
-      <link>https://www.hoyolab.com/article/47811352</link>
+      <link>https://www.hoyolab.com/article/47811352?lang=de-de</link>
       <guid isPermaLink="true">https://www.hoyolab.com/article/47811352</guid>
       <pubDate>Wed, 16 Dec 2026 04:00:05 GMT</pubDate>
+      <teyvat:datum>16.12.2026</teyvat:datum>
       <author>HoYoLAB</author>
-      <description>&lt;img src="https://upload-os-bbs.hoyolab.com/upload/2026/12/15/0/e30a52e843253c6fda67e08917d9e4d4_6228956646948104342.jpeg?x-oss-process=image%2Fresize%2Cs_1000%2Fauto-orient%2C0%2Finterlace%2C1%2Fformat%2Cwebp%2Fquality%2Cq_70" alt="Artikelbild"&gt;&lt;p&gt;&amp;gt;&amp;gt; An der Aktion teilnehmen &amp;lt;&amp;lt; - Aktionszeitraum - 16. bis 29. Dezember 2026, 23:59:59 Uhr (UTC+8) * Nach dem Ende der Aktion kannst du…&lt;/p&gt;</description>
-      <media:thumbnail url="https://upload-os-bbs.hoyolab.com/upload/2026/12/15/0/e30a52e843253c6fda67e08917d9e4d4_6228956646948104342.jpeg?x-oss-process=image%2Fresize%2Cs_1000%2Fauto-orient%2C0%2Finterlace%2C1%2Fformat%2Cwebp%2Fquality%2Cq_70" />
+      <teyvat:bildquelle>Offizielles Artikelcover</teyvat:bildquelle>
+      <description>&lt;img src="https://upload-os-bbs.hoyolab.com/upload/2026/12/15/0/e30a52e843253c6fda67e08917d9e4d4_6228956646948104342.jpeg" alt="Offizielles Artikelcover"&gt;&lt;p&gt;&amp;gt;&amp;gt; An der Aktion teilnehmen &amp;lt;&amp;lt; - Aktionszeitraum - 16. bis 29.&lt;/p&gt;</description>
+      <media:thumbnail url="https://upload-os-bbs.hoyolab.com/upload/2026/12/15/0/e30a52e843253c6fda67e08917d9e4d4_6228956646948104342.jpeg" />
     </item>
     <item>
       <title>Aktion in Version 7.3: Teile das HoYoverse-Aufladezentrum und gewinne Urgestein – Phase 1</title>
-      <link>https://www.hoyolab.com/article/47808675</link>
+      <link>https://www.hoyolab.com/article/47808675?lang=de-de</link>
       <guid isPermaLink="true">https://www.hoyolab.com/article/47808675</guid>
       <pubDate>Wed, 16 Dec 2026 02:00:11 GMT</pubDate>
+      <teyvat:datum>16.12.2026</teyvat:datum>
       <author>HoYoLAB</author>
-      <description>&lt;img src="https://upload-os-bbs.hoyolab.com/upload/2026/12/15/f25048e7ea68758a8c69fa439809b1bc_8743132820134600729.jpg?x-oss-process=image%2Fresize%2Cs_1000%2Fauto-orient%2C0%2Finterlace%2C1%2Fformat%2Cwebp%2Fquality%2Cq_70" alt="Artikelbild"&gt;&lt;p&gt;Olah, Reisender! Das offizielle HoYoverse-Aufladezentrum von Genshin Impact ist in Version 7.3 online! Besuche das Aufladezentrum und erhalte beim ersten Aufladen nach dem Start der…&lt;/p&gt;</description>
-      <media:thumbnail url="https://upload-os-bbs.hoyolab.com/upload/2026/12/15/f25048e7ea68758a8c69fa439809b1bc_8743132820134600729.jpg?x-oss-process=image%2Fresize%2Cs_1000%2Fauto-orient%2C0%2Finterlace%2C1%2Fformat%2Cwebp%2Fquality%2Cq_70" />
+      <teyvat:bildquelle>Offizielles Artikelcover</teyvat:bildquelle>
+      <description>&lt;img src="https://upload-os-bbs.hoyolab.com/upload/2026/12/15/9f25d7f56a03e74e3057e9f93e36d618_8005421115085426332.jpg" alt="Offizielles Artikelcover"&gt;&lt;p&gt;Das offizielle HoYoverse-Aufladezentrum von Genshin Impact ist in Version 7.3 online!&lt;/p&gt;</description>
+      <media:thumbnail url="https://upload-os-bbs.hoyolab.com/upload/2026/12/15/9f25d7f56a03e74e3057e9f93e36d618_8005421115085426332.jpg" />
     </item>
     <item>
       <title>Urgestein-Belohnungen: Nimm an den Themenaktionen zu Anastasya und Danica teil und gewinne Urgestein</title>
-      <link>https://www.hoyolab.com/article/47808674</link>
+      <link>https://www.hoyolab.com/article/47808674?lang=de-de</link>
       <guid isPermaLink="true">https://www.hoyolab.com/article/47808674</guid>
       <pubDate>Wed, 16 Dec 2026 02:00:07 GMT</pubDate>
+      <teyvat:datum>16.12.2026</teyvat:datum>
       <author>HoYoLAB</author>
-      <description>&lt;img src="https://upload-os-bbs.hoyolab.com/upload/2026/12/15/84abf5129e277d603890f3963db55061_5216230955288280652.png" alt="Artikelbild"&gt;&lt;p&gt;Olah, Reisende! Nimm an den Diskussionen zu den Figuren teil, um Profilbildrahmen zu erhalten. Außerdem hast du die Chance, Urgestein zu gewinnen! Themenaktion zu Anastasya…&lt;/p&gt;</description>
-      <media:thumbnail url="https://upload-os-bbs.hoyolab.com/upload/2026/12/15/84abf5129e277d603890f3963db55061_5216230955288280652.png" />
+      <teyvat:bildquelle>Offizielles Artikelcover</teyvat:bildquelle>
+      <description>&lt;img src="https://upload-os-bbs.hoyolab.com/upload/2026/12/15/f981c6abfe6a9ac5c12a80424788c34c_3795668355384950131.jpg" alt="Offizielles Artikelcover"&gt;&lt;p&gt;Nimm an den Diskussionen zu den Figuren teil, um Profilbildrahmen zu erhalten. Außerdem hast du die Chance, Urgestein zu gewinnen!&lt;/p&gt;</description>
+      <media:thumbnail url="https://upload-os-bbs.hoyolab.com/upload/2026/12/15/f981c6abfe6a9ac5c12a80424788c34c_3795668355384950131.jpg" />
     </item>
     <item>
       <title>Erläuterungen zur Aktualisierung, Problembehebung und Optimierung von Editor und Miliastra Sandbox in Version 7.3</title>
-      <link>https://www.hoyolab.com/article/47808673</link>
+      <link>https://www.hoyolab.com/article/47808673?lang=de-de</link>
       <guid isPermaLink="true">https://www.hoyolab.com/article/47808673</guid>
       <pubDate>Wed, 16 Dec 2026 02:00:04 GMT</pubDate>
+      <teyvat:datum>16.12.2026</teyvat:datum>
       <author>HoYoLAB</author>
-      <description>&lt;img src="https://upload-os-bbs.hoyolab.com/upload/2026/12/14/8940d096531a5fb079027490f812d761_6658139833425432308.jpg?x-oss-process=image%2Fresize%2Cs_1000%2Fauto-orient%2C0%2Finterlace%2C1%2Fformat%2Cwebp%2Fquality%2Cq_70" alt="Artikelbild"&gt;&lt;p&gt;Lieber Level-Creator („Handwerker“), um allen Handwerkern eine kreativere Arbeitsumgebung und ein besseres Erstellungserlebnis zu bieten, werden die Entwickler den „Editor und Miliastra Sandbox“ den Rückmeldungen…&lt;/p&gt;</description>
-      <media:thumbnail url="https://upload-os-bbs.hoyolab.com/upload/2026/12/14/8940d096531a5fb079027490f812d761_6658139833425432308.jpg?x-oss-process=image%2Fresize%2Cs_1000%2Fauto-orient%2C0%2Finterlace%2C1%2Fformat%2Cwebp%2Fquality%2Cq_70" />
+      <teyvat:bildquelle>Offizielles Versionsmotiv 7.3</teyvat:bildquelle>
+      <description>&lt;img src="https://fastcdn.hoyoverse.com/content-v2/hk4e/167646/a191483fa70d17eec90b5b126717d504_5439607903165845821.jpg" alt="Offizielles Versionsmotiv 7.3"&gt;&lt;p&gt;Lieber Level-Creator („Handwerker“), um allen Handwerkern eine kreativere Arbeitsumgebung und ein besseres Erstellungserlebnis zu bieten, werden die Entwickler den „Editor und Miliastra Sandbox“ den Rückmeldungen…&lt;/p&gt;</description>
+      <media:thumbnail url="https://fastcdn.hoyoverse.com/content-v2/hk4e/167646/a191483fa70d17eec90b5b126717d504_5439607903165845821.jpg" />
     </item>
     <item>
       <title>Erläuterungen zur Aktualisierung auf Version 7.3 „Die Welt, die sie liebt“</title>
-      <link>https://www.hoyolab.com/article/47807626</link>
+      <link>https://www.hoyolab.com/article/47807626?lang=de-de</link>
       <guid isPermaLink="true">https://www.hoyolab.com/article/47807626</guid>
       <pubDate>Tue, 15 Dec 2026 23:00:06 GMT</pubDate>
+      <teyvat:datum>15.12.2026</teyvat:datum>
       <author>HoYoLAB</author>
-      <description>&lt;img src="https://upload-os-bbs.hoyolab.com/upload/2026/12/15/0/ff7b421790ec67c209e4936953a3f14e_9051227846521014134.jpeg?x-oss-process=image%2Fresize%2Cs_1000%2Fauto-orient%2C0%2Finterlace%2C1%2Fformat%2Cwebp%2Fquality%2Cq_70" alt="Artikelbild"&gt;&lt;p&gt;Lieber Reisender, hier findest du Details zur Aktualisierung auf Version 7.3 „Die Welt, die sie liebt“ sowie zur Entschädigung dafür. - Entschädigung - Entschädigung für…&lt;/p&gt;</description>
-      <media:thumbnail url="https://upload-os-bbs.hoyolab.com/upload/2026/12/15/0/ff7b421790ec67c209e4936953a3f14e_9051227846521014134.jpeg?x-oss-process=image%2Fresize%2Cs_1000%2Fauto-orient%2C0%2Finterlace%2C1%2Fformat%2Cwebp%2Fquality%2Cq_70" />
+      <teyvat:bildquelle>Offizielles Artikelcover</teyvat:bildquelle>
+      <description>&lt;img src="https://upload-os-bbs.hoyolab.com/upload/2026/12/15/0/ff7b421790ec67c209e4936953a3f14e_4162947171329980099.jpeg" alt="Offizielles Artikelcover"&gt;&lt;p&gt;hier findest du Details zur Aktualisierung auf Version 7.3 „Die Welt, die sie liebt“ sowie zur Entschädigung dafür.&lt;/p&gt;</description>
+      <media:thumbnail url="https://upload-os-bbs.hoyolab.com/upload/2026/12/15/0/ff7b421790ec67c209e4936953a3f14e_4162947171329980099.jpeg" />
     </item>
     <item>
       <title>Ankündigung des Saisonstarts von „Wettstreit-Saison“</title>
-      <link>https://www.hoyolab.com/article/47800870</link>
+      <link>https://www.hoyolab.com/article/47800870?lang=de-de</link>
       <guid isPermaLink="true">https://www.hoyolab.com/article/47800870</guid>
       <pubDate>Tue, 15 Dec 2026 09:00:04 GMT</pubDate>
+      <teyvat:datum>15.12.2026</teyvat:datum>
       <author>HoYoLAB</author>
-      <description>&lt;img src="https://upload-os-bbs.hoyolab.com/upload/2026/12/14/6a5d7224a17a6aaa23e5e8f126c9b2c0_677946778987164659.jpg?x-oss-process=image%2Fresize%2Cs_1000%2Fauto-orient%2C0%2Finterlace%2C1%2Fformat%2Cwebp%2Fquality%2Cq_70" alt="Artikelbild"&gt;&lt;p&gt;- Saisonzeitraum - Vorbereitungsphase der Saison: Nach Aktualisierung auf Version 7.3 bis 2026/12/17 09:59 Uhr Spielphase der Saison: 2026/12/17 10:00 Uhr bis 2027/01/26 03:59 Uhr…&lt;/p&gt;</description>
-      <media:thumbnail url="https://upload-os-bbs.hoyolab.com/upload/2026/12/14/6a5d7224a17a6aaa23e5e8f126c9b2c0_677946778987164659.jpg?x-oss-process=image%2Fresize%2Cs_1000%2Fauto-orient%2C0%2Finterlace%2C1%2Fformat%2Cwebp%2Fquality%2Cq_70" />
+      <teyvat:bildquelle>Offizielles Artikelcover</teyvat:bildquelle>
+      <description>&lt;img src="https://upload-os-bbs.hoyolab.com/upload/2026/12/14/6a5d7224a17a6aaa23e5e8f126c9b2c0_677946778987164659.jpg" alt="Offizielles Artikelcover"&gt;&lt;p&gt;Saisonzeitraum - Vorbereitungsphase der Saison: Nach Aktualisierung auf Version 7.3 bis 2026/12/17 09:59 Uhr Spielphase der Saison: 2026/12/17 10:00 Uhr bis 2027/01/26 03:59 Uhr Präsentationsphase…&lt;/p&gt;</description>
+      <media:thumbnail url="https://upload-os-bbs.hoyolab.com/upload/2026/12/14/6a5d7224a17a6aaa23e5e8f126c9b2c0_677946778987164659.jpg" />
     </item>
     <item>
       <title>„Prächtige Gewandungen – Heldenmut“: Nimm teil und erhalte das Mannekin-Look-Set „Eisklinge mit rapidem Kern“ deiner Wahl</title>
-      <link>https://www.hoyolab.com/article/47800507</link>
+      <link>https://www.hoyolab.com/article/47800507?lang=de-de</link>
       <guid isPermaLink="true">https://www.hoyolab.com/article/47800507</guid>
       <pubDate>Tue, 15 Dec 2026 08:00:07 GMT</pubDate>
+      <teyvat:datum>15.12.2026</teyvat:datum>
       <author>HoYoLAB</author>
-      <description>&lt;img src="https://upload-os-bbs.hoyolab.com/upload/2026/12/14/5a4be226d22181e96b7f9893b1406773_8338281953972665508.jpg?x-oss-process=image%2Fresize%2Cs_1000%2Fauto-orient%2C0%2Finterlace%2C1%2Fformat%2Cwebp%2Fquality%2Cq_70" alt="Artikelbild"&gt;&lt;p&gt;- Aktionszeitraum - Nach Aktualisierung auf Version 7.3 bis 2027/01/27 05:59 Uhr - Aktionsbelohnungen - Mannekin-Look-Set „Eisklinge mit rapidem Kern“ deiner Wahl ×1, Geoden der…&lt;/p&gt;</description>
-      <media:thumbnail url="https://upload-os-bbs.hoyolab.com/upload/2026/12/14/5a4be226d22181e96b7f9893b1406773_8338281953972665508.jpg?x-oss-process=image%2Fresize%2Cs_1000%2Fauto-orient%2C0%2Finterlace%2C1%2Fformat%2Cwebp%2Fquality%2Cq_70" />
+      <teyvat:bildquelle>Offizielles Artikelcover</teyvat:bildquelle>
+      <description>&lt;img src="https://upload-os-bbs.hoyolab.com/upload/2026/12/14/5a4be226d22181e96b7f9893b1406773_7157769702174422760.jpg" alt="Offizielles Artikelcover"&gt;&lt;p&gt;Aktionszeitraum - Nach Aktualisierung auf Version 7.3 bis 2027/01/27 05:59 Uhr - Aktionsbelohnungen - Mannekin-Look-Set „Eisklinge mit rapidem Kern“ deiner Wahl ×1, Geoden der Wiedererschaffung…&lt;/p&gt;</description>
+      <media:thumbnail url="https://upload-os-bbs.hoyolab.com/upload/2026/12/14/5a4be226d22181e96b7f9893b1406773_7157769702174422760.jpg" />
     </item>
     <item>
       <title>„Schätze des Wonderlands – Wolkenlicht und fließender Nebel“: Mannekin-Looks jetzt verfügbar</title>
-      <link>https://www.hoyolab.com/article/47800254</link>
+      <link>https://www.hoyolab.com/article/47800254?lang=de-de</link>
       <guid isPermaLink="true">https://www.hoyolab.com/article/47800254</guid>
       <pubDate>Tue, 15 Dec 2026 07:30:06 GMT</pubDate>
+      <teyvat:datum>15.12.2026</teyvat:datum>
       <author>HoYoLAB</author>
-      <description>&lt;img src="https://upload-os-bbs.hoyolab.com/upload/2026/12/14/c6aa3ca48c9e901e1db2913130dec1aa_5203711569995856815.jpg" alt="Artikelbild"&gt;&lt;p&gt;- Wunschzeit - Nach Aktualisierung auf Version 7.3 bis 2027/01/26 14:59 Uhr - Vorstellung des Aktionswunschs - ● Während des Aktionszeitraums werden der limitierte legendäre…&lt;/p&gt;</description>
+      <teyvat:bildquelle>Offizielles Artikelcover</teyvat:bildquelle>
+      <description>&lt;img src="https://upload-os-bbs.hoyolab.com/upload/2026/12/14/c6aa3ca48c9e901e1db2913130dec1aa_5203711569995856815.jpg" alt="Offizielles Artikelcover"&gt;&lt;p&gt;Wunschzeit - Nach Aktualisierung auf Version 7.3 bis 2027/01/26 14:59 Uhr - Vorstellung des Aktionswunschs - ● Während des Aktionszeitraums werden der limitierte legendäre 5-Sterne-Look…&lt;/p&gt;</description>
       <media:thumbnail url="https://upload-os-bbs.hoyolab.com/upload/2026/12/14/c6aa3ca48c9e901e1db2913130dec1aa_5203711569995856815.jpg" />
     </item>
     <item>
       <title>„Schätze des Wonderlands – Wettstreit um taktische Formation“: Neue Mannekin-Looks jetzt verfügbar</title>
-      <link>https://www.hoyolab.com/article/47800063</link>
+      <link>https://www.hoyolab.com/article/47800063?lang=de-de</link>
       <guid isPermaLink="true">https://www.hoyolab.com/article/47800063</guid>
       <pubDate>Tue, 15 Dec 2026 07:00:05 GMT</pubDate>
+      <teyvat:datum>15.12.2026</teyvat:datum>
       <author>HoYoLAB</author>
-      <description>&lt;img src="https://upload-os-bbs.hoyolab.com/upload/2026/12/14/c3e30081a4d2c7150384bf662543089f_458113869805200051.jpg" alt="Artikelbild"&gt;&lt;p&gt;Während des Aktionszeitraums kannst du durch den Aktionswunsch „Wettstreit um taktische Formation“, die „Chronik des Wettstreits“ oder beim Miliastra-Händler deine gewünschten Mannekin-Looks erhalten! Trage ein…&lt;/p&gt;</description>
+      <teyvat:bildquelle>Offizielles Artikelcover</teyvat:bildquelle>
+      <description>&lt;img src="https://upload-os-bbs.hoyolab.com/upload/2026/12/14/c3e30081a4d2c7150384bf662543089f_458113869805200051.jpg" alt="Offizielles Artikelcover"&gt;&lt;p&gt;Während des Aktionszeitraums kannst du durch den Aktionswunsch „Wettstreit um taktische Formation“, die „Chronik des Wettstreits“ oder beim Miliastra-Händler deine gewünschten Mannekin-Looks erhalten!&lt;/p&gt;</description>
       <media:thumbnail url="https://upload-os-bbs.hoyolab.com/upload/2026/12/14/c3e30081a4d2c7150384bf662543089f_458113869805200051.jpg" />
     </item>
     <item>
       <title>Figuren-Trailer von Genshin Impact – „Danica: Wirbelner Anker“</title>
-      <link>https://www.hoyolab.com/article/47798916</link>
+      <link>https://www.hoyolab.com/article/47798916?lang=de-de</link>
       <guid isPermaLink="true">https://www.hoyolab.com/article/47798916</guid>
       <pubDate>Tue, 15 Dec 2026 04:00:05 GMT</pubDate>
+      <teyvat:datum>15.12.2026</teyvat:datum>
       <author>HoYoLAB</author>
-      <description>&lt;img src="https://upload-os-bbs.hoyolab.com/upload/2026/12/15/0/6ae9220874324a644830c2a5ba525b8e_8602849135608066928.jpeg?x-oss-process=image%2Fresize%2Cs_1000%2Fauto-orient%2C0%2Finterlace%2C1%2Fformat%2Cwebp%2Fquality%2Cq_70" alt="Artikelbild"&gt;&lt;p&gt;Hindernisse können von allen Seiten kommen. Von deinen Gegnern, deinem Umfeld, sogar ... von deinen Verbündeten. Erhebe deine Klinge und fege sie alle hinweg. YouTube:…&lt;/p&gt;</description>
-      <media:thumbnail url="https://upload-os-bbs.hoyolab.com/upload/2026/12/15/0/6ae9220874324a644830c2a5ba525b8e_8602849135608066928.jpeg?x-oss-process=image%2Fresize%2Cs_1000%2Fauto-orient%2C0%2Finterlace%2C1%2Fformat%2Cwebp%2Fquality%2Cq_70" />
+      <teyvat:bildquelle>Offizielles Artikelcover</teyvat:bildquelle>
+      <description>&lt;img src="https://upload-os-bbs.hoyolab.com/upload/2026/12/15/0/6ae9220874324a644830c2a5ba525b8e_3033832927466534560.jpeg" alt="Offizielles Artikelcover"&gt;&lt;p&gt;Hindernisse können von allen Seiten kommen. Von deinen Gegnern, deinem Umfeld, sogar ... von deinen Verbündeten. Erhebe deine Klinge und fege sie alle hinweg.&lt;/p&gt;</description>
+      <media:thumbnail url="https://upload-os-bbs.hoyolab.com/upload/2026/12/15/0/6ae9220874324a644830c2a5ba525b8e_3033832927466534560.jpeg" />
     </item>
     <item>
       <title>Aktionsvorschau für Version 7.3 „Die Welt, die sie liebt“ – Teil 1</title>
-      <link>https://www.hoyolab.com/article/47788213</link>
+      <link>https://www.hoyolab.com/article/47788213?lang=de-de</link>
       <guid isPermaLink="true">https://www.hoyolab.com/article/47788213</guid>
       <pubDate>Mon, 14 Dec 2026 04:10:07 GMT</pubDate>
+      <teyvat:datum>14.12.2026</teyvat:datum>
       <author>HoYoLAB</author>
-      <description>&lt;img src="https://upload-os-bbs.hoyolab.com/upload/2026/12/14/0/6f16f5ed5224d5c69a6288c7fe0da3ca_7611327773536112982.jpeg" alt="Artikelbild"&gt;&lt;p&gt;Hallo, Reisender! Version 7.3 „Die Welt, die sie liebt“ steht vor der Tür, also schauen wir uns doch mal an, welche Prämien und Aktionen es…&lt;/p&gt;</description>
+      <teyvat:bildquelle>Offizielles Artikelcover</teyvat:bildquelle>
+      <description>&lt;img src="https://upload-os-bbs.hoyolab.com/upload/2026/12/14/0/6f16f5ed5224d5c69a6288c7fe0da3ca_7611327773536112982.jpeg" alt="Offizielles Artikelcover"&gt;&lt;p&gt;Version 7.3 „Die Welt, die sie liebt“ steht vor der Tür, also schauen wir uns doch mal an, welche Prämien und Aktionen es in der…&lt;/p&gt;</description>
       <media:thumbnail url="https://upload-os-bbs.hoyolab.com/upload/2026/12/14/0/6f16f5ed5224d5c69a6288c7fe0da3ca_7611327773536112982.jpeg" />
     </item>
     <item>
       <title>Ankündigung zu den Aktionsgebeten von Version 7.3 – Teil 1</title>
-      <link>https://www.hoyolab.com/article/47788145</link>
+      <link>https://www.hoyolab.com/article/47788145?lang=de-de</link>
       <guid isPermaLink="true">https://www.hoyolab.com/article/47788145</guid>
       <pubDate>Mon, 14 Dec 2026 04:00:06 GMT</pubDate>
+      <teyvat:datum>14.12.2026</teyvat:datum>
       <author>HoYoLAB</author>
-      <description>&lt;img src="https://upload-os-bbs.hoyolab.com/upload/2026/12/11/fd51ca52a98207c5d87b16891eddf958_2018951534565298557.jpg?x-oss-process=image%2Fresize%2Cs_1000%2Fauto-orient%2C0%2Finterlace%2C1%2Fformat%2Cwebp%2Fquality%2Cq_70" alt="Artikelbild"&gt;&lt;p&gt;Gebet „Morgen nach der dunkelsten Nacht“: Höhere Wahrscheinlichkeit für „Erweckung der Frostkrone – Anastasya (Kryo)“! Während des Aktionszeitraums kannst du beim Aktionsgebet mehr Figuren und…&lt;/p&gt;</description>
-      <media:thumbnail url="https://upload-os-bbs.hoyolab.com/upload/2026/12/11/fd51ca52a98207c5d87b16891eddf958_2018951534565298557.jpg?x-oss-process=image%2Fresize%2Cs_1000%2Fauto-orient%2C0%2Finterlace%2C1%2Fformat%2Cwebp%2Fquality%2Cq_70" />
+      <teyvat:bildquelle>Offizielles Artikelcover</teyvat:bildquelle>
+      <description>&lt;img src="https://upload-os-bbs.hoyolab.com/upload/2026/12/11/fd51ca52a98207c5d87b16891eddf958_4682952693780293438.jpg" alt="Offizielles Artikelcover"&gt;&lt;p&gt;Gebet „Morgen nach der dunkelsten Nacht“: Höhere Wahrscheinlichkeit für „Erweckung der Frostkrone – Anastasya (Kryo)“!&lt;/p&gt;</description>
+      <media:thumbnail url="https://upload-os-bbs.hoyolab.com/upload/2026/12/11/fd51ca52a98207c5d87b16891eddf958_4682952693780293438.jpg" />
     </item>
     <item>
       <title>„Geniale Beschwörung“: Glut des Schmiedereichs – Spiel der Strategie</title>
-      <link>https://www.hoyolab.com/article/47788143</link>
+      <link>https://www.hoyolab.com/article/47788143?lang=de-de</link>
       <guid isPermaLink="true">https://www.hoyolab.com/article/47788143</guid>
       <pubDate>Mon, 14 Dec 2026 04:00:05 GMT</pubDate>
+      <teyvat:datum>14.12.2026</teyvat:datum>
       <author>HoYoLAB</author>
-      <description>&lt;img src="https://upload-os-bbs.hoyolab.com/upload/2026/12/10/897171083e922c3e6a3028afc9ba321e_3009630744382152359.jpg?x-oss-process=image%2Fresize%2Cs_1000%2Fauto-orient%2C0%2Finterlace%2C1%2Fformat%2Cwebp%2Fquality%2Cq_70" alt="Artikelbild"&gt;&lt;p&gt;- Aktionsbelohnung - - Aktionszeitraum - Während der Version 7.3 verfügbar - Teilnahmebedingungen - Abenteuerstufe 32 Abschließen des Archontenauftrags Prolog – 3. Akt „Das Lied…&lt;/p&gt;</description>
-      <media:thumbnail url="https://upload-os-bbs.hoyolab.com/upload/2026/12/10/897171083e922c3e6a3028afc9ba321e_3009630744382152359.jpg?x-oss-process=image%2Fresize%2Cs_1000%2Fauto-orient%2C0%2Finterlace%2C1%2Fformat%2Cwebp%2Fquality%2Cq_70" />
+      <teyvat:bildquelle>Offizielles Artikelcover</teyvat:bildquelle>
+      <description>&lt;img src="https://upload-os-bbs.hoyolab.com/upload/2026/12/10/897171083e922c3e6a3028afc9ba321e_6045197181774468595.jpg" alt="Offizielles Artikelcover"&gt;&lt;p&gt;Aktionsbelohnung - - Aktionszeitraum - Während der Version 7.3 verfügbar - Teilnahmebedingungen - Abenteuerstufe 32 Abschließen des Archontenauftrags Prolog – 3.&lt;/p&gt;</description>
+      <media:thumbnail url="https://upload-os-bbs.hoyolab.com/upload/2026/12/10/897171083e922c3e6a3028afc9ba321e_6045197181774468595.jpg" />
     </item>
     <item>
       <title>„Die Welt, die sie liebt“: Schließe den Archontenauftrag innerhalb der vorgegebenen Zeit ab, um zusätzlich Urgestein, Materialien für den Figurenaufstieg und andere Belohnungen zu erhalten</title>
-      <link>https://www.hoyolab.com/article/47788142</link>
+      <link>https://www.hoyolab.com/article/47788142?lang=de-de</link>
       <guid isPermaLink="true">https://www.hoyolab.com/article/47788142</guid>
       <pubDate>Mon, 14 Dec 2026 04:00:05 GMT</pubDate>
+      <teyvat:datum>14.12.2026</teyvat:datum>
       <author>HoYoLAB</author>
-      <description>&lt;img src="https://upload-os-bbs.hoyolab.com/upload/2026/12/10/d656af25a89fb23d6b36a90cc62d2ce0_4028697786408222283.jpg?x-oss-process=image%2Fresize%2Cs_1000%2Fauto-orient%2C0%2Finterlace%2C1%2Fformat%2Cwebp%2Fquality%2Cq_70" alt="Artikelbild"&gt;&lt;p&gt;Nach der Aktualisierung auf die neue Version werden die neuen Archontenaufträge Kapitel VII – 7. Akt und 8. Akt dauerhaft verfügbar sein. Du kannst sie…&lt;/p&gt;</description>
-      <media:thumbnail url="https://upload-os-bbs.hoyolab.com/upload/2026/12/10/d656af25a89fb23d6b36a90cc62d2ce0_4028697786408222283.jpg?x-oss-process=image%2Fresize%2Cs_1000%2Fauto-orient%2C0%2Finterlace%2C1%2Fformat%2Cwebp%2Fquality%2Cq_70" />
+      <teyvat:bildquelle>Offizielles Artikelcover</teyvat:bildquelle>
+      <description>&lt;img src="https://upload-os-bbs.hoyolab.com/upload/2026/12/10/d656af25a89fb23d6b36a90cc62d2ce0_5130756420279015562.jpg" alt="Offizielles Artikelcover"&gt;&lt;p&gt;Nach der Aktualisierung auf die neue Version werden die neuen Archontenaufträge Kapitel VII – 7. Akt und 8. Akt dauerhaft verfügbar sein.&lt;/p&gt;</description>
+      <media:thumbnail url="https://upload-os-bbs.hoyolab.com/upload/2026/12/10/d656af25a89fb23d6b36a90cc62d2ce0_5130756420279015562.jpg" />
     </item>
     <item>
       <title>Erläuterungen zum Weltauftrag „Die Disziplin der Palastmädchen“</title>
-      <link>https://www.hoyolab.com/article/47788141</link>
+      <link>https://www.hoyolab.com/article/47788141?lang=de-de</link>
       <guid isPermaLink="true">https://www.hoyolab.com/article/47788141</guid>
       <pubDate>Mon, 14 Dec 2026 04:00:05 GMT</pubDate>
+      <teyvat:datum>14.12.2026</teyvat:datum>
       <author>HoYoLAB</author>
-      <description>&lt;img src="https://upload-os-bbs.hoyolab.com/upload/2026/12/10/767553309047d7adb80b04833c199e51_4597319256921151306.jpg?x-oss-process=image%2Fresize%2Cs_1000%2Fauto-orient%2C0%2Finterlace%2C1%2Fformat%2Cwebp%2Fquality%2Cq_70" alt="Artikelbild"&gt;&lt;p&gt;Sobald du die erforderliche Abenteuerstufe erreicht hast und die entsprechenden Voraussetzungen erfüllst, nimmst du automatisch den Weltauftrag „Die Disziplin der Palastmädchen“ an. Nach dem Abschluss…&lt;/p&gt;</description>
-      <media:thumbnail url="https://upload-os-bbs.hoyolab.com/upload/2026/12/10/767553309047d7adb80b04833c199e51_4597319256921151306.jpg?x-oss-process=image%2Fresize%2Cs_1000%2Fauto-orient%2C0%2Finterlace%2C1%2Fformat%2Cwebp%2Fquality%2Cq_70" />
+      <teyvat:bildquelle>Offizielles Artikelcover</teyvat:bildquelle>
+      <description>&lt;img src="https://upload-os-bbs.hoyolab.com/upload/2026/12/10/767553309047d7adb80b04833c199e51_4029880156947759191.jpg" alt="Offizielles Artikelcover"&gt;&lt;p&gt;Sobald du die erforderliche Abenteuerstufe erreicht hast und die entsprechenden Voraussetzungen erfüllst, nimmst du automatisch den Weltauftrag „Die Disziplin der Palastmädchen“ an.&lt;/p&gt;</description>
+      <media:thumbnail url="https://upload-os-bbs.hoyolab.com/upload/2026/12/10/767553309047d7adb80b04833c199e51_4029880156947759191.jpg" />
     </item>
     <item>
       <title>Figuren-Trailer von Genshin Impact – „Anastasya: Tagesanbruch“</title>
-      <link>https://www.hoyolab.com/article/47788140</link>
+      <link>https://www.hoyolab.com/article/47788140?lang=de-de</link>
       <guid isPermaLink="true">https://www.hoyolab.com/article/47788140</guid>
       <pubDate>Mon, 14 Dec 2026 04:00:05 GMT</pubDate>
+      <teyvat:datum>14.12.2026</teyvat:datum>
       <author>HoYoLAB</author>
-      <description>&lt;img src="https://upload-os-bbs.hoyolab.com/upload/2026/12/14/0/34b3cc38fb5e49aabe9579894d016c01_1064479341286171771.jpeg?x-oss-process=image%2Fresize%2Cs_1000%2Fauto-orient%2C0%2Finterlace%2C1%2Fformat%2Cwebp%2Fquality%2Cq_70" alt="Artikelbild"&gt;&lt;p&gt;O Nacht! So sehr an die Bitterkeit unendlicher Einsamkeit gewöhnt – erinnerst du dich noch an das Licht des Polarsterns? YouTube: https://youtu.be/sjFzNk_wbEM&lt;/p&gt;</description>
-      <media:thumbnail url="https://upload-os-bbs.hoyolab.com/upload/2026/12/14/0/34b3cc38fb5e49aabe9579894d016c01_1064479341286171771.jpeg?x-oss-process=image%2Fresize%2Cs_1000%2Fauto-orient%2C0%2Finterlace%2C1%2Fformat%2Cwebp%2Fquality%2Cq_70" />
+      <teyvat:bildquelle>Offizielles Artikelcover</teyvat:bildquelle>
+      <description>&lt;img src="https://upload-os-bbs.hoyolab.com/upload/2026/12/14/0/34b3cc38fb5e49aabe9579894d016c01_6809650746791320472.jpeg" alt="Offizielles Artikelcover"&gt;&lt;p&gt;O Nacht! So sehr an die Bitterkeit unendlicher Einsamkeit gewöhnt – erinnerst du dich noch an das Licht des Polarsterns? YouTube: https://youtu.be/sjFzNk_wbEM&lt;/p&gt;</description>
+      <media:thumbnail url="https://upload-os-bbs.hoyolab.com/upload/2026/12/14/0/34b3cc38fb5e49aabe9579894d016c01_6809650746791320472.jpeg" />
     </item>
     <item>
       <title>Ankündigung der Wartung zur Aktualisierung auf Version 7.3</title>
-      <link>https://www.hoyolab.com/article/47787792</link>
+      <link>https://www.hoyolab.com/article/47787792?lang=de-de</link>
       <guid isPermaLink="true">https://www.hoyolab.com/article/47787792</guid>
       <pubDate>Mon, 14 Dec 2026 03:10:06 GMT</pubDate>
+      <teyvat:datum>14.12.2026</teyvat:datum>
       <author>HoYoLAB</author>
-      <description>&lt;img src="https://upload-os-bbs.hoyolab.com/upload/2026/12/11/0/3d047cb3a0ca43c9cc1b1699e45e3db6_5615960468304455226.jpeg?x-oss-process=image%2Fresize%2Cs_1000%2Fauto-orient%2C0%2Finterlace%2C1%2Fformat%2Cwebp%2Fquality%2Cq_70" alt="Artikelbild"&gt;&lt;p&gt;Lieber Reisender, Die Entwickler werden am 2026/12/16 06:00 (UTC+8) Uhr eine Wartung zur Versionsaktualisierung durchführen. Nach der Wartung wird das Spiel auf die neue Version…&lt;/p&gt;</description>
-      <media:thumbnail url="https://upload-os-bbs.hoyolab.com/upload/2026/12/11/0/3d047cb3a0ca43c9cc1b1699e45e3db6_5615960468304455226.jpeg?x-oss-process=image%2Fresize%2Cs_1000%2Fauto-orient%2C0%2Finterlace%2C1%2Fformat%2Cwebp%2Fquality%2Cq_70" />
+      <teyvat:bildquelle>Offizielles Artikelcover</teyvat:bildquelle>
+      <description>&lt;img src="https://upload-os-bbs.hoyolab.com/upload/2026/12/11/0/3d047cb3a0ca43c9cc1b1699e45e3db6_5615960468304455226.jpeg" alt="Offizielles Artikelcover"&gt;&lt;p&gt;Die Entwickler werden am 2026/12/16 06:00 (UTC+8) Uhr eine Wartung zur Versionsaktualisierung durchführen.&lt;/p&gt;</description>
+      <media:thumbnail url="https://upload-os-bbs.hoyolab.com/upload/2026/12/11/0/3d047cb3a0ca43c9cc1b1699e45e3db6_5615960468304455226.jpeg" />
     </item>
     <item>
       <title>Was die Haushofmeisterin Danica „aus der Fassung bringen“ kann, ist doch tatsächlich ...?</title>
-      <link>https://www.hoyolab.com/article/47754103</link>
+      <link>https://www.hoyolab.com/article/47754103?lang=de-de</link>
       <guid isPermaLink="true">https://www.hoyolab.com/article/47754103</guid>
       <pubDate>Fri, 11 Dec 2026 04:10:05 GMT</pubDate>
+      <teyvat:datum>11.12.2026</teyvat:datum>
       <author>HoYoLAB</author>
-      <description>&lt;img src="https://upload-os-bbs.hoyolab.com/upload/2026/12/10/0/83bcb248d8075ed4782be54d341dffeb_923247412286577453.jpeg?x-oss-process=image%2Fresize%2Cs_1000%2Fauto-orient%2C0%2Finterlace%2C1%2Fformat%2Cwebp%2Fquality%2Cq_70" alt="Artikelbild"&gt;&lt;p&gt;Als Haushofmeisterin des Zapolyarny-Palasts sieht Danica „Perfektion“ stets als Maßstab für ihr Handeln an. Ganz gleich, welche Gäste sie empfangen muss oder wie heikel eine…&lt;/p&gt;</description>
-      <media:thumbnail url="https://upload-os-bbs.hoyolab.com/upload/2026/12/10/0/83bcb248d8075ed4782be54d341dffeb_923247412286577453.jpeg?x-oss-process=image%2Fresize%2Cs_1000%2Fauto-orient%2C0%2Finterlace%2C1%2Fformat%2Cwebp%2Fquality%2Cq_70" />
+      <teyvat:bildquelle>Offizielles Artikelcover</teyvat:bildquelle>
+      <description>&lt;img src="https://upload-os-bbs.hoyolab.com/upload/2026/12/10/0/83bcb248d8075ed4782be54d341dffeb_923247412286577453.jpeg" alt="Offizielles Artikelcover"&gt;&lt;p&gt;Als Haushofmeisterin des Zapolyarny-Palasts sieht Danica „Perfektion“ stets als Maßstab für ihr Handeln an.&lt;/p&gt;</description>
+      <media:thumbnail url="https://upload-os-bbs.hoyolab.com/upload/2026/12/10/0/83bcb248d8075ed4782be54d341dffeb_923247412286577453.jpeg" />
     </item>
     <item>
       <title>Figurenvorschau für Anastasya – „Eine Nacht friedlichen Schlafs“ | Genshin Impact</title>
-      <link>https://www.hoyolab.com/article/47743976</link>
+      <link>https://www.hoyolab.com/article/47743976?lang=de-de</link>
       <guid isPermaLink="true">https://www.hoyolab.com/article/47743976</guid>
       <pubDate>Thu, 10 Dec 2026 04:00:05 GMT</pubDate>
+      <teyvat:datum>10.12.2026</teyvat:datum>
       <author>HoYoLAB</author>
-      <description>&lt;img src="https://upload-os-bbs.hoyolab.com/upload/2026/12/10/0/d633fbcf5b3cc4ea3057beacbf95e0ed_3089025870872721074.jpeg?x-oss-process=image%2Fresize%2Cs_1000%2Fauto-orient%2C0%2Finterlace%2C1%2Fformat%2Cwebp%2Fquality%2Cq_70" alt="Artikelbild"&gt;&lt;p&gt;Die dunkelste Nacht reflektiert wie ungeschmolzenes Eis das Licht der fernen Morgendämmerung, um jenen, die in bitterer Kälte und Hass umherirren, eine Nacht friedlichen Schlafs…&lt;/p&gt;</description>
-      <media:thumbnail url="https://upload-os-bbs.hoyolab.com/upload/2026/12/10/0/d633fbcf5b3cc4ea3057beacbf95e0ed_3089025870872721074.jpeg?x-oss-process=image%2Fresize%2Cs_1000%2Fauto-orient%2C0%2Finterlace%2C1%2Fformat%2Cwebp%2Fquality%2Cq_70" />
+      <teyvat:bildquelle>Offizielles Artikelcover</teyvat:bildquelle>
+      <description>&lt;img src="https://upload-os-bbs.hoyolab.com/upload/2026/12/10/0/d633fbcf5b3cc4ea3057beacbf95e0ed_8143924201058603968.jpeg" alt="Offizielles Artikelcover"&gt;&lt;p&gt;Die dunkelste Nacht reflektiert wie ungeschmolzenes Eis das Licht der fernen Morgendämmerung, um jenen, die in bitterer Kälte und Hass umherirren, eine Nacht friedlichen Schlafs…&lt;/p&gt;</description>
+      <media:thumbnail url="https://upload-os-bbs.hoyolab.com/upload/2026/12/10/0/d633fbcf5b3cc4ea3057beacbf95e0ed_8143924201058603968.jpeg" />
     </item>
     <item>
       <title>Figurenvorschau für Danica – „Meer der Eisklingen“ | Genshin Impact</title>
-      <link>https://www.hoyolab.com/article/47733884</link>
+      <link>https://www.hoyolab.com/article/47733884?lang=de-de</link>
       <guid isPermaLink="true">https://www.hoyolab.com/article/47733884</guid>
       <pubDate>Wed, 09 Dec 2026 04:00:06 GMT</pubDate>
+      <teyvat:datum>09.12.2026</teyvat:datum>
       <author>HoYoLAB</author>
-      <description>&lt;img src="https://upload-os-bbs.hoyolab.com/upload/2026/12/09/0/e7f5a8b81fbd7dd9b1804dd91caa9a53_6290943436579593587.jpeg" alt="Artikelbild"&gt;&lt;p&gt;Nachdem wir Menschen unsere Ängste, Zweifel und das Gefühl der Bedeutungslosigkeit überwunden haben, haben wir in diesem kurzen Leben Fuß gefasst. Erst dann blicken wir…&lt;/p&gt;</description>
+      <teyvat:bildquelle>Offizielles Artikelcover</teyvat:bildquelle>
+      <description>&lt;img src="https://upload-os-bbs.hoyolab.com/upload/2026/12/09/0/e7f5a8b81fbd7dd9b1804dd91caa9a53_6290943436579593587.jpeg" alt="Offizielles Artikelcover"&gt;&lt;p&gt;Nachdem wir Menschen unsere Ängste, Zweifel und das Gefühl der Bedeutungslosigkeit überwunden haben, haben wir in diesem kurzen Leben Fuß gefasst.&lt;/p&gt;</description>
       <media:thumbnail url="https://upload-os-bbs.hoyolab.com/upload/2026/12/09/0/e7f5a8b81fbd7dd9b1804dd91caa9a53_6290943436579593587.jpeg" />
     </item>
     <item>
       <title>Erläuterungen zu den neuen Artefakten von Version 7.3 „Die Welt, die sie liebt“</title>
-      <link>https://www.hoyolab.com/article/47725768</link>
+      <link>https://www.hoyolab.com/article/47725768?lang=de-de</link>
       <guid isPermaLink="true">https://www.hoyolab.com/article/47725768</guid>
       <pubDate>Tue, 08 Dec 2026 10:00:03 GMT</pubDate>
+      <teyvat:datum>08.12.2026</teyvat:datum>
       <author>HoYoLAB</author>
-      <description>&lt;img src="https://upload-os-bbs.hoyolab.com/upload/2026/12/04/c89bb3c3b50a69a40f9a88416c5676de_2787379816482878774.jpg?x-oss-process=image%2Fresize%2Cs_1000%2Fauto-orient%2C0%2Finterlace%2C1%2Fformat%2Cwebp%2Fquality%2Cq_70" alt="Artikelbild"&gt;&lt;p&gt;Hallo, Reisender! Heute stellen wir dir die neuen Artefaktsets von Version 7.3 vor!&lt;/p&gt;</description>
-      <media:thumbnail url="https://upload-os-bbs.hoyolab.com/upload/2026/12/04/c89bb3c3b50a69a40f9a88416c5676de_2787379816482878774.jpg?x-oss-process=image%2Fresize%2Cs_1000%2Fauto-orient%2C0%2Finterlace%2C1%2Fformat%2Cwebp%2Fquality%2Cq_70" />
+      <teyvat:bildquelle>Offizielles Artikelcover</teyvat:bildquelle>
+      <description>&lt;img src="https://upload-os-bbs.hoyolab.com/upload/2026/12/04/c89bb3c3b50a69a40f9a88416c5676de_2050916124193646023.jpg" alt="Offizielles Artikelcover"&gt;&lt;p&gt;Heute stellen wir dir die neuen Artefaktsets von Version 7.3 vor!&lt;/p&gt;</description>
+      <media:thumbnail url="https://upload-os-bbs.hoyolab.com/upload/2026/12/04/c89bb3c3b50a69a40f9a88416c5676de_2050916124193646023.jpg" />
     </item>
     <item>
       <title>Das exklusive Hintergrundbild zum Aktionskalender von Version 7.3 ist jetzt verfügbar!</title>
-      <link>https://www.hoyolab.com/article/47723023</link>
+      <link>https://www.hoyolab.com/article/47723023?lang=de-de</link>
       <guid isPermaLink="true">https://www.hoyolab.com/article/47723023</guid>
       <pubDate>Tue, 08 Dec 2026 04:10:06 GMT</pubDate>
+      <teyvat:datum>08.12.2026</teyvat:datum>
       <author>HoYoLAB</author>
-      <description>&lt;img src="https://upload-os-bbs.hoyolab.com/upload/2026/12/07/425174cd1adeb9c60717c62593df4d0b_6303027535073193642.jpg" alt="Artikelbild"&gt;&lt;p&gt;Klicke hier, um das Hintergrundbild zu speichern!&lt;/p&gt;</description>
+      <teyvat:bildquelle>Offizielles Artikelcover</teyvat:bildquelle>
+      <description>&lt;img src="https://upload-os-bbs.hoyolab.com/upload/2026/12/07/425174cd1adeb9c60717c62593df4d0b_6303027535073193642.jpg" alt="Offizielles Artikelcover"&gt;&lt;p&gt;Klicke hier, um das Hintergrundbild zu speichern!&lt;/p&gt;</description>
       <media:thumbnail url="https://upload-os-bbs.hoyolab.com/upload/2026/12/07/425174cd1adeb9c60717c62593df4d0b_6303027535073193642.jpg" />
     </item>
     <item>
       <title>Erläuterungen zu den neuen Waffen von Version 7.3 „Die Welt, die sie liebt“</title>
-      <link>https://www.hoyolab.com/article/47722989</link>
+      <link>https://www.hoyolab.com/article/47722989?lang=de-de</link>
       <guid isPermaLink="true">https://www.hoyolab.com/article/47722989</guid>
       <pubDate>Tue, 08 Dec 2026 04:05:06 GMT</pubDate>
+      <teyvat:datum>08.12.2026</teyvat:datum>
       <author>HoYoLAB</author>
-      <description>&lt;img src="https://upload-os-bbs.hoyolab.com/upload/2026/12/07/f8bed2cb59f6c2f15f1180a0e48395dc_4627853150963468205.jpg?x-oss-process=image%2Fresize%2Cs_1000%2Fauto-orient%2C0%2Finterlace%2C1%2Fformat%2Cwebp%2Fquality%2Cq_70" alt="Artikelbild"&gt;&lt;p&gt;Hallo Reisender! Das Gebet „Göttliches Werk“ wird am 16. Dezember nach der Aktualisierung auf Version 7.3 verfügbar sein, wobei die Wahrscheinlichkeit, die neuen Waffen „Bogen…&lt;/p&gt;</description>
-      <media:thumbnail url="https://upload-os-bbs.hoyolab.com/upload/2026/12/07/f8bed2cb59f6c2f15f1180a0e48395dc_4627853150963468205.jpg?x-oss-process=image%2Fresize%2Cs_1000%2Fauto-orient%2C0%2Finterlace%2C1%2Fformat%2Cwebp%2Fquality%2Cq_70" />
+      <teyvat:bildquelle>Offizielles Artikelcover</teyvat:bildquelle>
+      <description>&lt;img src="https://upload-os-bbs.hoyolab.com/upload/2026/12/07/f8bed2cb59f6c2f15f1180a0e48395dc_4627853150963468205.jpg" alt="Offizielles Artikelcover"&gt;&lt;p&gt;Das Gebet „Göttliches Werk“ wird am 16.&lt;/p&gt;</description>
+      <media:thumbnail url="https://upload-os-bbs.hoyolab.com/upload/2026/12/07/f8bed2cb59f6c2f15f1180a0e48395dc_4627853150963468205.jpg" />
     </item>
     <item>
       <title>Vorführung der Fähigkeiten der Figuren – „Danica: Schattendienerin des Winterpalastes“</title>
-      <link>https://www.hoyolab.com/article/47710161</link>
+      <link>https://www.hoyolab.com/article/47710161?lang=de-de</link>
       <guid isPermaLink="true">https://www.hoyolab.com/article/47710161</guid>
       <pubDate>Mon, 07 Dec 2026 04:00:09 GMT</pubDate>
+      <teyvat:datum>07.12.2026</teyvat:datum>
       <author>HoYoLAB</author>
-      <description>&lt;img src="https://upload-os-bbs.hoyolab.com/upload/2026/12/07/0/4873476d23a0cc8599a878969d890e30_1793317591760260691.jpeg" alt="Artikelbild"&gt;&lt;p&gt;Die pflichtbewusste Haushofmeisterin des Palastes, Danica, die sich stets fürsorglich um ihre Kameraden kümmert, kann in Gefahrenmomenten auch ihre scharfe Seite zeigen und alle Hindernisse…&lt;/p&gt;</description>
+      <teyvat:bildquelle>Offizielles Artikelcover</teyvat:bildquelle>
+      <description>&lt;img src="https://upload-os-bbs.hoyolab.com/upload/2026/12/07/0/4873476d23a0cc8599a878969d890e30_1793317591760260691.jpeg" alt="Offizielles Artikelcover"&gt;&lt;p&gt;Die pflichtbewusste Haushofmeisterin des Palastes, Danica, die sich stets fürsorglich um ihre Kameraden kümmert, kann in Gefahrenmomenten auch ihre scharfe Seite zeigen und alle Hindernisse…&lt;/p&gt;</description>
       <media:thumbnail url="https://upload-os-bbs.hoyolab.com/upload/2026/12/07/0/4873476d23a0cc8599a878969d890e30_1793317591760260691.jpeg" />
     </item>
     <item>
       <title>Vorführung der Fähigkeiten der Figuren – „Anastasya: Erweckung der Frostkrone“</title>
-      <link>https://www.hoyolab.com/article/47695382</link>
+      <link>https://www.hoyolab.com/article/47695382?lang=de-de</link>
       <guid isPermaLink="true">https://www.hoyolab.com/article/47695382</guid>
       <pubDate>Sun, 06 Dec 2026 04:00:09 GMT</pubDate>
+      <teyvat:datum>06.12.2026</teyvat:datum>
       <author>HoYoLAB</author>
-      <description>&lt;img src="https://upload-os-bbs.hoyolab.com/upload/2026/12/05/0/ff7f8dd44c462e205459face43107d1e_7682811856563242407.jpeg?x-oss-process=image%2Fresize%2Cs_1000%2Fauto-orient%2C0%2Finterlace%2C1%2Fformat%2Cwebp%2Fquality%2Cq_70" alt="Artikelbild"&gt;&lt;p&gt;„Meine Gebieterin, meine kühle Zarin ...“ All jene, die mit dir die bittere Kälte durchlebt haben, folgen dir nun bis ans Ende der langen Nacht…&lt;/p&gt;</description>
-      <media:thumbnail url="https://upload-os-bbs.hoyolab.com/upload/2026/12/05/0/ff7f8dd44c462e205459face43107d1e_7682811856563242407.jpeg?x-oss-process=image%2Fresize%2Cs_1000%2Fauto-orient%2C0%2Finterlace%2C1%2Fformat%2Cwebp%2Fquality%2Cq_70" />
+      <teyvat:bildquelle>Offizielles Artikelcover</teyvat:bildquelle>
+      <description>&lt;img src="https://upload-os-bbs.hoyolab.com/upload/2026/12/05/0/ff7f8dd44c462e205459face43107d1e_2509241554935124266.jpeg" alt="Offizielles Artikelcover"&gt;&lt;p&gt;„Meine Gebieterin, meine kühle Zarin ...“ All jene, die mit dir die bittere Kälte durchlebt haben, folgen dir nun bis ans Ende der langen Nacht…&lt;/p&gt;</description>
+      <media:thumbnail url="https://upload-os-bbs.hoyolab.com/upload/2026/12/05/0/ff7f8dd44c462e205459face43107d1e_2509241554935124266.jpeg" />
     </item>
     <item>
       <title>Ihre „Fesseln“, ihre „Barmherzigkeit“ – Anekdoten zu Anastasya</title>
-      <link>https://www.hoyolab.com/article/47682678</link>
+      <link>https://www.hoyolab.com/article/47682678?lang=de-de</link>
       <guid isPermaLink="true">https://www.hoyolab.com/article/47682678</guid>
       <pubDate>Sat, 05 Dec 2026 10:00:04 GMT</pubDate>
+      <teyvat:datum>05.12.2026</teyvat:datum>
       <author>HoYoLAB</author>
-      <description>&lt;img src="https://upload-os-bbs.hoyolab.com/upload/2026/12/04/effa72bf8fb538cc692737a68b3263d9_5494203491525417114.jpg" alt="Artikelbild"&gt;&lt;p&gt;Man sagt, in den Augen der Zarin spiegele sich jeder Zentimeter des bitterkalten Landes von Snezhnaya wider ... Sie muss stets die richtigen Entscheidungen treffen,…&lt;/p&gt;</description>
+      <teyvat:bildquelle>Offizielles Artikelcover</teyvat:bildquelle>
+      <description>&lt;img src="https://upload-os-bbs.hoyolab.com/upload/2026/12/04/effa72bf8fb538cc692737a68b3263d9_5494203491525417114.jpg" alt="Offizielles Artikelcover"&gt;&lt;p&gt;Man sagt, in den Augen der Zarin spiegele sich jeder Zentimeter des bitterkalten Landes von Snezhnaya wider ...&lt;/p&gt;</description>
       <media:thumbnail url="https://upload-os-bbs.hoyolab.com/upload/2026/12/04/effa72bf8fb538cc692737a68b3263d9_5494203491525417114.jpg" />
     </item>
     <item>
       <title>Aktionskalender für Version 7.3</title>
-      <link>https://www.hoyolab.com/article/47665080</link>
+      <link>https://www.hoyolab.com/article/47665080?lang=de-de</link>
       <guid isPermaLink="true">https://www.hoyolab.com/article/47665080</guid>
       <pubDate>Fri, 04 Dec 2026 13:30:03 GMT</pubDate>
+      <teyvat:datum>04.12.2026</teyvat:datum>
       <author>HoYoLAB</author>
-      <description>&lt;img src="https://upload-os-bbs.hoyolab.com/upload/2026/12/04/b4eb72700e1a2d937b69e4288107fc36_3976592961092789145.jpg?x-oss-process=image%2Fresize%2Cs_1000%2Fauto-orient%2C0%2Finterlace%2C1%2Fformat%2Cwebp%2Fquality%2Cq_70" alt="Artikelbild"&gt;&lt;p&gt;Klicke hier, um dir das Bild anzusehen und die Belohnungen zur Version in Echtzeit zu verfolgen&lt;/p&gt;</description>
-      <media:thumbnail url="https://upload-os-bbs.hoyolab.com/upload/2026/12/04/b4eb72700e1a2d937b69e4288107fc36_3976592961092789145.jpg?x-oss-process=image%2Fresize%2Cs_1000%2Fauto-orient%2C0%2Finterlace%2C1%2Fformat%2Cwebp%2Fquality%2Cq_70" />
+      <teyvat:bildquelle>Offizielles Artikelcover</teyvat:bildquelle>
+      <description>&lt;img src="https://upload-os-bbs.hoyolab.com/upload/2026/12/04/b4eb72700e1a2d937b69e4288107fc36_8088737986599071938.jpg" alt="Offizielles Artikelcover"&gt;&lt;p&gt;Klicke hier, um dir das Bild anzusehen und die Belohnungen zur Version in Echtzeit zu verfolgen&lt;/p&gt;</description>
+      <media:thumbnail url="https://upload-os-bbs.hoyolab.com/upload/2026/12/04/b4eb72700e1a2d937b69e4288107fc36_8088737986599071938.jpg" />
     </item>
     <item>
       <title>„Genshin Impact – Erinnerungen an Teyvat“ ist jetzt verfügbar!</title>
-      <link>https://www.hoyolab.com/article/47663312</link>
+      <link>https://www.hoyolab.com/article/47663312?lang=de-de</link>
       <guid isPermaLink="true">https://www.hoyolab.com/article/47663312</guid>
       <pubDate>Fri, 04 Dec 2026 12:30:06 GMT</pubDate>
+      <teyvat:datum>04.12.2026</teyvat:datum>
       <author>HoYoLAB</author>
-      <description>&lt;img src="https://upload-os-bbs.hoyolab.com/upload/2026/12/03/0/c78d562ab6b5f966344fa9cc90d41e4c_5988007523969191420.jpeg?x-oss-process=image%2Fresize%2Cs_1000%2Fauto-orient%2C0%2Finterlace%2C1%2Fformat%2Cwebp%2Fquality%2Cq_70" alt="Artikelbild"&gt;&lt;p&gt;&amp;gt;&amp;gt; An der Aktion teilnehmen &amp;lt;&amp;lt; „Teyvat kurz und bündig“: Dieses Erinnerungsalbum stellt die Erlebnisse und Geschichten zusammen, die das Entwicklerteam auf seinem bisherigen Weg…&lt;/p&gt;</description>
-      <media:thumbnail url="https://upload-os-bbs.hoyolab.com/upload/2026/12/03/0/c78d562ab6b5f966344fa9cc90d41e4c_5988007523969191420.jpeg?x-oss-process=image%2Fresize%2Cs_1000%2Fauto-orient%2C0%2Finterlace%2C1%2Fformat%2Cwebp%2Fquality%2Cq_70" />
+      <teyvat:bildquelle>Offizielles Artikelcover</teyvat:bildquelle>
+      <description>&lt;img src="https://upload-os-bbs.hoyolab.com/upload/2026/12/03/0/c78d562ab6b5f966344fa9cc90d41e4c_5988007523969191420.jpeg" alt="Offizielles Artikelcover"&gt;&lt;p&gt;&amp;gt;&amp;gt; An der Aktion teilnehmen &amp;lt;&amp;lt; „Teyvat kurz und bündig“: Dieses Erinnerungsalbum stellt die Erlebnisse und Geschichten zusammen, die das Entwicklerteam auf seinem bisherigen Weg…&lt;/p&gt;</description>
+      <media:thumbnail url="https://upload-os-bbs.hoyolab.com/upload/2026/12/03/0/c78d562ab6b5f966344fa9cc90d41e4c_5988007523969191420.jpeg" />
     </item>
     <item>
       <title>Diskussionsraum zur Sondersendung zu Version 7.3! Verwobenes Schicksal ×500 zu gewinnen!</title>
-      <link>https://www.hoyolab.com/article/47662629</link>
+      <link>https://www.hoyolab.com/article/47662629?lang=de-de</link>
       <guid isPermaLink="true">https://www.hoyolab.com/article/47662629</guid>
       <pubDate>Fri, 04 Dec 2026 11:55:05 GMT</pubDate>
+      <teyvat:datum>04.12.2026</teyvat:datum>
       <author>HoYoLAB</author>
-      <description>&lt;img src="https://upload-os-bbs.hoyolab.com/upload/2026/12/18/34611e31093a406d178ab74856d88e64_7048114405888486799.png?x-oss-process=image%2Fresize%2Cs_1000%2Fauto-orient%2C0%2Finterlace%2C1%2Fformat%2Cwebp%2Fquality%2Cq_70" alt="Artikelbild"&gt;&lt;p&gt;Olah, Reisende! Genshin Impact wird bald auf die neue Version aktualisiert! Reden wir darüber, auf welche Inhalte ihr euch am meisten freut! YouTube: https://youtu.be/Zi0amxcAoqs Option…&lt;/p&gt;</description>
-      <media:thumbnail url="https://upload-os-bbs.hoyolab.com/upload/2026/12/18/34611e31093a406d178ab74856d88e64_7048114405888486799.png?x-oss-process=image%2Fresize%2Cs_1000%2Fauto-orient%2C0%2Finterlace%2C1%2Fformat%2Cwebp%2Fquality%2Cq_70" />
+      <teyvat:bildquelle>Offizielles Artikelcover</teyvat:bildquelle>
+      <description>&lt;img src="https://upload-os-bbs.hoyolab.com/upload/2026/12/04/cffba46d4110bb21dc830c5c6f2f88ae_3647698610644724379.jpg" alt="Offizielles Artikelcover"&gt;&lt;p&gt;Genshin Impact wird bald auf die neue Version aktualisiert! Reden wir darüber, auf welche Inhalte ihr euch am meisten freut!&lt;/p&gt;</description>
+      <media:thumbnail url="https://upload-os-bbs.hoyolab.com/upload/2026/12/04/cffba46d4110bb21dc830c5c6f2f88ae_3647698610644724379.jpg" />
     </item>
     <item>
       <title>Nimm an der Aktion teil, um die Chance auf „verwobenes Schicksal ×10“ zu erhalten!</title>
-      <link>https://www.hoyolab.com/article/47660807</link>
+      <link>https://www.hoyolab.com/article/47660807?lang=de-de</link>
       <guid isPermaLink="true">https://www.hoyolab.com/article/47660807</guid>
       <pubDate>Fri, 04 Dec 2026 10:07:43 GMT</pubDate>
+      <teyvat:datum>04.12.2026</teyvat:datum>
       <author>HoYoLAB</author>
-      <description>&lt;img src="https://upload-os-bbs.hoyolab.com/upload/2026/12/04/d01774aa341a76d3e733ee9b54b0a7d6_8030768988631803364.jpg?x-oss-process=image%2Fresize%2Cs_1000%2Fauto-orient%2C0%2Finterlace%2C1%2Fformat%2Cwebp%2Fquality%2Cq_70" alt="Artikelbild"&gt;&lt;p&gt;Reisende, die Sondersendung zu Version 7.3 beginnt in 2 Stunden! Die Sondersendung beginnt am 04.12.2026, 13:00 Uhr (UTC+1) &amp;gt;&amp;gt;&amp;gt; Auf Twitch Auf YouTube In dieser…&lt;/p&gt;</description>
-      <media:thumbnail url="https://upload-os-bbs.hoyolab.com/upload/2026/12/04/d01774aa341a76d3e733ee9b54b0a7d6_8030768988631803364.jpg?x-oss-process=image%2Fresize%2Cs_1000%2Fauto-orient%2C0%2Finterlace%2C1%2Fformat%2Cwebp%2Fquality%2Cq_70" />
+      <teyvat:bildquelle>Offizielles Artikelcover</teyvat:bildquelle>
+      <description>&lt;img src="https://upload-os-bbs.hoyolab.com/upload/2026/12/04/d01774aa341a76d3e733ee9b54b0a7d6_8030768988631803364.jpg" alt="Offizielles Artikelcover"&gt;&lt;p&gt;Reisende, die Sondersendung zu Version 7.3 beginnt in 2 Stunden!&lt;/p&gt;</description>
+      <media:thumbnail url="https://upload-os-bbs.hoyolab.com/upload/2026/12/04/d01774aa341a76d3e733ee9b54b0a7d6_8030768988631803364.jpg" />
     </item>
     <item>
       <title>Die Webaktion „Lange Nacht“ ist zeitlich begrenzt verfügbar</title>
-      <link>https://www.hoyolab.com/article/47654973</link>
+      <link>https://www.hoyolab.com/article/47654973?lang=de-de</link>
       <guid isPermaLink="true">https://www.hoyolab.com/article/47654973</guid>
       <pubDate>Fri, 04 Dec 2026 04:00:06 GMT</pubDate>
+      <teyvat:datum>04.12.2026</teyvat:datum>
       <author>HoYoLAB</author>
-      <description>&lt;img src="https://upload-os-bbs.hoyolab.com/upload/2026/12/03/0/745d44427c4fc6a558c7ccce00c1514a_5597487857216357327.jpeg?x-oss-process=image%2Fresize%2Cs_1000%2Fauto-orient%2C0%2Finterlace%2C1%2Fformat%2Cwebp%2Fquality%2Cq_70" alt="Artikelbild"&gt;&lt;p&gt;&amp;gt;&amp;gt; An der Aktion teilnehmen &amp;lt;&amp;lt; - Aktionszeitraum - 4. Dezember 2026 bis 15. Dezember 2026, 23:59 Uhr (UTC+8) * Nach dem Ende der Aktion…&lt;/p&gt;</description>
-      <media:thumbnail url="https://upload-os-bbs.hoyolab.com/upload/2026/12/03/0/745d44427c4fc6a558c7ccce00c1514a_5597487857216357327.jpeg?x-oss-process=image%2Fresize%2Cs_1000%2Fauto-orient%2C0%2Finterlace%2C1%2Fformat%2Cwebp%2Fquality%2Cq_70" />
+      <teyvat:bildquelle>Offizielles Artikelcover</teyvat:bildquelle>
+      <description>&lt;img src="https://upload-os-bbs.hoyolab.com/upload/2026/12/03/0/745d44427c4fc6a558c7ccce00c1514a_5597487857216357327.jpeg" alt="Offizielles Artikelcover"&gt;&lt;p&gt;&amp;gt;&amp;gt; An der Aktion teilnehmen &amp;lt;&amp;lt; - Aktionszeitraum - 4. Dezember 2026 bis 15.&lt;/p&gt;</description>
+      <media:thumbnail url="https://upload-os-bbs.hoyolab.com/upload/2026/12/03/0/745d44427c4fc6a558c7ccce00c1514a_5597487857216357327.jpeg" />
     </item>
     <item>
       <title>Die Webaktion „Saison der Strahlenden Momente im Wonderland“ ist zeitlich begrenzt verfügbar!</title>
-      <link>https://www.hoyolab.com/article/47579095</link>
+      <link>https://www.hoyolab.com/article/47579095?lang=de-de</link>
       <guid isPermaLink="true">https://www.hoyolab.com/article/47579095</guid>
       <pubDate>Fri, 27 Nov 2026 09:00:06 GMT</pubDate>
+      <teyvat:datum>27.11.2026</teyvat:datum>
       <author>HoYoLAB</author>
-      <description>&lt;img src="https://upload-os-bbs.hoyolab.com/upload/2026/11/26/0/356b6ff064ed565fde168989c1964212_8443008499356592634.png?x-oss-process=image%2Fresize%2Cs_1000%2Fauto-orient%2C0%2Finterlace%2C1%2Fformat%2Cwebp%2Fquality%2Cq_70" alt="Artikelbild"&gt;&lt;p&gt;&amp;gt;&amp;gt; An der Aktion teilnehmen &amp;lt;&amp;lt; - Aktionszeitraum - 27. November 2026 bis 8. Dezember 2026, 3:59:59 Uhr (UTC+8) * Nach dem Ende der Aktion…&lt;/p&gt;</description>
-      <media:thumbnail url="https://upload-os-bbs.hoyolab.com/upload/2026/11/26/0/356b6ff064ed565fde168989c1964212_8443008499356592634.png?x-oss-process=image%2Fresize%2Cs_1000%2Fauto-orient%2C0%2Finterlace%2C1%2Fformat%2Cwebp%2Fquality%2Cq_70" />
+      <teyvat:bildquelle>Offizielles Artikelcover</teyvat:bildquelle>
+      <description>&lt;img src="https://upload-os-bbs.hoyolab.com/upload/2026/11/26/0/356b6ff064ed565fde168989c1964212_7361899066329248943.png" alt="Offizielles Artikelcover"&gt;&lt;p&gt;&amp;gt;&amp;gt; An der Aktion teilnehmen &amp;lt;&amp;lt; - Aktionszeitraum - 27. November 2026 bis 8.&lt;/p&gt;</description>
+      <media:thumbnail url="https://upload-os-bbs.hoyolab.com/upload/2026/11/26/0/356b6ff064ed565fde168989c1964212_7361899066329248943.png" />
     </item>
     <item>
       <title>Aktion in Version 7.2: Teile das HoYoverse-Aufladezentrum und gewinne Urgestein – Phase 2</title>
-      <link>https://www.hoyolab.com/article/47546927</link>
+      <link>https://www.hoyolab.com/article/47546927?lang=de-de</link>
       <guid isPermaLink="true">https://www.hoyolab.com/article/47546927</guid>
       <pubDate>Tue, 24 Nov 2026 04:00:06 GMT</pubDate>
+      <teyvat:datum>24.11.2026</teyvat:datum>
       <author>HoYoLAB</author>
-      <description>&lt;img src="https://upload-os-bbs.hoyolab.com/upload/2026/11/23/e9b76180a6967c3b13a54a5661427cc9_8439966774333155377.jpg?x-oss-process=image%2Fresize%2Cs_1000%2Fauto-orient%2C0%2Finterlace%2C1%2Fformat%2Cwebp%2Fquality%2Cq_70" alt="Artikelbild"&gt;&lt;p&gt;Olah, Reisender! Die Aktion zum Teilen im HoYoverse-Aufladezentrum in Version 7.2 startet mit zusätzlichen attraktiveren Belohnungen! Besuche das Aufladezentrum und erhalte beim ersten Aufladen nach…&lt;/p&gt;</description>
-      <media:thumbnail url="https://upload-os-bbs.hoyolab.com/upload/2026/11/23/e9b76180a6967c3b13a54a5661427cc9_8439966774333155377.jpg?x-oss-process=image%2Fresize%2Cs_1000%2Fauto-orient%2C0%2Finterlace%2C1%2Fformat%2Cwebp%2Fquality%2Cq_70" />
+      <teyvat:bildquelle>Offizielles Artikelcover</teyvat:bildquelle>
+      <description>&lt;img src="https://upload-os-bbs.hoyolab.com/upload/2026/11/23/4207f30752d2a44db50573793c3c6527_866425405890345922.jpg" alt="Offizielles Artikelcover"&gt;&lt;p&gt;Die Aktion zum Teilen im HoYoverse-Aufladezentrum in Version 7.2 startet mit zusätzlichen attraktiveren Belohnungen!&lt;/p&gt;</description>
+      <media:thumbnail url="https://upload-os-bbs.hoyolab.com/upload/2026/11/23/4207f30752d2a44db50573793c3c6527_866425405890345922.jpg" />
     </item>
     <item>
       <title>Urgestein-Belohnungen: Nimm an den Themenaktionen zu Zibai und Linnea teil und gewinne Urgestein</title>
-      <link>https://www.hoyolab.com/article/47546919</link>
+      <link>https://www.hoyolab.com/article/47546919?lang=de-de</link>
       <guid isPermaLink="true">https://www.hoyolab.com/article/47546919</guid>
       <pubDate>Tue, 24 Nov 2026 03:59:07 GMT</pubDate>
+      <teyvat:datum>24.11.2026</teyvat:datum>
       <author>HoYoLAB</author>
-      <description>&lt;img src="https://upload-os-bbs.hoyolab.com/upload/2026/11/23/bc905c0ef391559efa330b8f772ee9f7_5059183193689114934.png?x-oss-process=image%2Fresize%2Cs_1000%2Fauto-orient%2C0%2Finterlace%2C1%2Fformat%2Cwebp%2Fquality%2Cq_70" alt="Artikelbild"&gt;&lt;p&gt;Olah, Reisende! Nimm an den Diskussionen zu den Figuren teil, um Profilbildrahmen zu erhalten. Außerdem hast du die Chance, Urgestein zu gewinnen! Themenaktion zu Zibai…&lt;/p&gt;</description>
-      <media:thumbnail url="https://upload-os-bbs.hoyolab.com/upload/2026/11/23/bc905c0ef391559efa330b8f772ee9f7_5059183193689114934.png?x-oss-process=image%2Fresize%2Cs_1000%2Fauto-orient%2C0%2Finterlace%2C1%2Fformat%2Cwebp%2Fquality%2Cq_70" />
+      <teyvat:bildquelle>Offizielles Artikelcover</teyvat:bildquelle>
+      <description>&lt;img src="https://upload-os-bbs.hoyolab.com/upload/2026/11/23/ef016ea35ed6f8498d8718fea6445afd_5374634741652022466.jpg" alt="Offizielles Artikelcover"&gt;&lt;p&gt;Nimm an den Diskussionen zu den Figuren teil, um Profilbildrahmen zu erhalten. Außerdem hast du die Chance, Urgestein zu gewinnen!&lt;/p&gt;</description>
+      <media:thumbnail url="https://upload-os-bbs.hoyolab.com/upload/2026/11/23/ef016ea35ed6f8498d8718fea6445afd_5374634741652022466.jpg" />
     </item>
     <item>
       <title>Die Beitragsaktion der Talent-Kolumne von Version 7.2 beginnt! Teile deine Ansichten zu Levels, um Belohnungen zu gewinnen.</title>
-      <link>https://www.hoyolab.com/article/47313870</link>
+      <link>https://www.hoyolab.com/article/47313870?lang=de-de</link>
       <guid isPermaLink="true">https://www.hoyolab.com/article/47313870</guid>
       <pubDate>Wed, 04 Nov 2026 09:00:07 GMT</pubDate>
+      <teyvat:datum>04.11.2026</teyvat:datum>
       <author>HoYoLAB</author>
-      <description>&lt;img src="https://upload-os-bbs.hoyolab.com/upload/2026/11/04/f353e17ef6de39216c47d4498fb6e7ab_6972711454376843470.png" alt="Artikelbild"&gt;&lt;p&gt;Hallo, Reisender! Version 7.2 ist jetzt verfügbar. Teile deine Ansichten zu Levels, um Urgestein und Arkane Keilsteine zu gewinnen! Aktionszeitraum 4. November 2026 bis 15.…&lt;/p&gt;</description>
-      <media:thumbnail url="https://upload-os-bbs.hoyolab.com/upload/2026/11/04/f353e17ef6de39216c47d4498fb6e7ab_6972711454376843470.png" />
+      <teyvat:bildquelle>Offizielles Artikelcover</teyvat:bildquelle>
+      <description>&lt;img src="https://upload-os-bbs.hoyolab.com/upload/2026/11/04/25fc436391b8e2a3589b66e863e1e458_6524786074538337737.jpg" alt="Offizielles Artikelcover"&gt;&lt;p&gt;Version 7.2 ist jetzt verfügbar. Teile deine Ansichten zu Levels, um Urgestein und Arkane Keilsteine zu gewinnen! Aktionszeitraum 4. November 2026 bis 15.&lt;/p&gt;</description>
+      <media:thumbnail url="https://upload-os-bbs.hoyolab.com/upload/2026/11/04/25fc436391b8e2a3589b66e863e1e458_6524786074538337737.jpg" />
     </item>
     <item>
       <title>V7.2 Bekannte Probleme und Aktualisierung</title>
-      <link>https://www.hoyolab.com/article/47312224</link>
+      <link>https://www.hoyolab.com/article/47312224?lang=de-de</link>
       <guid isPermaLink="true">https://www.hoyolab.com/article/47312224</guid>
       <pubDate>Wed, 04 Nov 2026 07:16:27 GMT</pubDate>
+      <teyvat:datum>04.11.2026</teyvat:datum>
       <author>HoYoLAB</author>
-      <description>&lt;img src="https://upload-os-bbs.hoyolab.com/upload/2026/11/04/0/3e25373c15732212287fccf3700b506d_1527284490718881720.webp?x-oss-process=image%2Fresize%2Cs_1000%2Fauto-orient%2C0%2Finterlace%2C1%2Fformat%2Cwebp%2Fquality%2Cq_70" alt="Artikelbild"&gt;&lt;p&gt;Lieber Reisender, um allen ein besseres Spielerlebnis zu bieten, werden die Entwickler die Rückmeldungen der Reisenden ernst nehmen und das Spiel dementsprechend verbessern und anpassen…&lt;/p&gt;</description>
-      <media:thumbnail url="https://upload-os-bbs.hoyolab.com/upload/2026/11/04/0/3e25373c15732212287fccf3700b506d_1527284490718881720.webp?x-oss-process=image%2Fresize%2Cs_1000%2Fauto-orient%2C0%2Finterlace%2C1%2Fformat%2Cwebp%2Fquality%2Cq_70" />
+      <teyvat:bildquelle>Offizielles Artikelcover</teyvat:bildquelle>
+      <description>&lt;img src="https://upload-os-bbs.hoyolab.com/upload/2026/11/04/0/3e25373c15732212287fccf3700b506d_1527284490718881720.webp" alt="Offizielles Artikelcover"&gt;&lt;p&gt;um allen ein besseres Spielerlebnis zu bieten, werden die Entwickler die Rückmeldungen der Reisenden ernst nehmen und das Spiel dementsprechend verbessern und anpassen sowie bekannte…&lt;/p&gt;</description>
+      <media:thumbnail url="https://upload-os-bbs.hoyolab.com/upload/2026/11/04/0/3e25373c15732212287fccf3700b506d_1527284490718881720.webp" />
     </item>
     <item>
       <title>Aktion in Version 7.2: Teile das HoYoverse-Aufladezentrum und gewinne Urgestein – Phase 1</title>
-      <link>https://www.hoyolab.com/article/47307205</link>
+      <link>https://www.hoyolab.com/article/47307205?lang=de-de</link>
       <guid isPermaLink="true">https://www.hoyolab.com/article/47307205</guid>
       <pubDate>Wed, 04 Nov 2026 02:00:10 GMT</pubDate>
+      <teyvat:datum>04.11.2026</teyvat:datum>
       <author>HoYoLAB</author>
-      <description>&lt;img src="https://upload-os-bbs.hoyolab.com/upload/2026/11/03/dd274c0b4619b0d4ec84cddf406c073e_1142245655400759653.jpg?x-oss-process=image%2Fresize%2Cs_1000%2Fauto-orient%2C0%2Finterlace%2C1%2Fformat%2Cwebp%2Fquality%2Cq_70" alt="Artikelbild"&gt;&lt;p&gt;Olah, Reisender! Das offizielle HoYoverse-Aufladezentrum von Genshin Impact ist in Version 7.2 online! Besuche das Aufladezentrum und erhalte beim ersten Aufladen nach dem Start der…&lt;/p&gt;</description>
-      <media:thumbnail url="https://upload-os-bbs.hoyolab.com/upload/2026/11/03/dd274c0b4619b0d4ec84cddf406c073e_1142245655400759653.jpg?x-oss-process=image%2Fresize%2Cs_1000%2Fauto-orient%2C0%2Finterlace%2C1%2Fformat%2Cwebp%2Fquality%2Cq_70" />
+      <teyvat:bildquelle>Offizielles Artikelcover</teyvat:bildquelle>
+      <description>&lt;img src="https://upload-os-bbs.hoyolab.com/upload/2026/11/03/d488fe7c323e3e5456d8c1642092fc96_8070490487116923693.jpg" alt="Offizielles Artikelcover"&gt;&lt;p&gt;Das offizielle HoYoverse-Aufladezentrum von Genshin Impact ist in Version 7.2 online!&lt;/p&gt;</description>
+      <media:thumbnail url="https://upload-os-bbs.hoyolab.com/upload/2026/11/03/d488fe7c323e3e5456d8c1642092fc96_8070490487116923693.jpg" />
     </item>
     <item>
       <title>Urgestein-Belohnungen: Nimm an den Themenaktionen zu Mitya und Furina teil und gewinne Urgestein</title>
-      <link>https://www.hoyolab.com/article/47307204</link>
+      <link>https://www.hoyolab.com/article/47307204?lang=de-de</link>
       <guid isPermaLink="true">https://www.hoyolab.com/article/47307204</guid>
       <pubDate>Wed, 04 Nov 2026 02:00:07 GMT</pubDate>
+      <teyvat:datum>04.11.2026</teyvat:datum>
       <author>HoYoLAB</author>
-      <description>&lt;img src="https://upload-os-bbs.hoyolab.com/upload/2026/11/03/5f2e99a57b1eeb21820ff28c4524dc35_540633241079564988.png?x-oss-process=image%2Fresize%2Cs_1000%2Fauto-orient%2C0%2Finterlace%2C1%2Fformat%2Cwebp%2Fquality%2Cq_70" alt="Artikelbild"&gt;&lt;p&gt;Olah, Reisende! Nimm an den Diskussionen zu den Figuren teil, um Profilbildrahmen zu erhalten. Außerdem hast du die Chance, Urgestein zu gewinnen! Themenaktion zu Mitya…&lt;/p&gt;</description>
-      <media:thumbnail url="https://upload-os-bbs.hoyolab.com/upload/2026/11/03/5f2e99a57b1eeb21820ff28c4524dc35_540633241079564988.png?x-oss-process=image%2Fresize%2Cs_1000%2Fauto-orient%2C0%2Finterlace%2C1%2Fformat%2Cwebp%2Fquality%2Cq_70" />
+      <teyvat:bildquelle>Offizielles Artikelcover</teyvat:bildquelle>
+      <description>&lt;img src="https://upload-os-bbs.hoyolab.com/upload/2026/11/03/84154748247e6e9b69e909da462374d2_975041972371596517.jpg" alt="Offizielles Artikelcover"&gt;&lt;p&gt;Nimm an den Diskussionen zu den Figuren teil, um Profilbildrahmen zu erhalten. Außerdem hast du die Chance, Urgestein zu gewinnen!&lt;/p&gt;</description>
+      <media:thumbnail url="https://upload-os-bbs.hoyolab.com/upload/2026/11/03/84154748247e6e9b69e909da462374d2_975041972371596517.jpg" />
     </item>
     <item>
       <title>Erläuterungen zur Aktualisierung auf Version 7.2 „Die Stunde der Zerstörung“</title>
-      <link>https://www.hoyolab.com/article/47306125</link>
+      <link>https://www.hoyolab.com/article/47306125?lang=de-de</link>
       <guid isPermaLink="true">https://www.hoyolab.com/article/47306125</guid>
       <pubDate>Tue, 03 Nov 2026 23:00:05 GMT</pubDate>
+      <teyvat:datum>03.11.2026</teyvat:datum>
       <author>HoYoLAB</author>
-      <description>&lt;img src="https://upload-os-bbs.hoyolab.com/upload/2026/11/03/0/b28ca58c6274e4d48f00a2f020f59a0d_3698266853088611051.jpeg?x-oss-process=image%2Fresize%2Cs_1000%2Fauto-orient%2C0%2Finterlace%2C1%2Fformat%2Cwebp%2Fquality%2Cq_70" alt="Artikelbild"&gt;&lt;p&gt;Lieber Reisender, hier findest du Details zur Aktualisierung auf Version 7.2 „Die Stunde der Zerstörung“ sowie zur Entschädigung dafür. - Entschädigung - Entschädigung für Serverpause…&lt;/p&gt;</description>
-      <media:thumbnail url="https://upload-os-bbs.hoyolab.com/upload/2026/11/03/0/b28ca58c6274e4d48f00a2f020f59a0d_3698266853088611051.jpeg?x-oss-process=image%2Fresize%2Cs_1000%2Fauto-orient%2C0%2Finterlace%2C1%2Fformat%2Cwebp%2Fquality%2Cq_70" />
+      <teyvat:bildquelle>Offizielles Artikelcover</teyvat:bildquelle>
+      <description>&lt;img src="https://upload-os-bbs.hoyolab.com/upload/2026/11/03/0/b28ca58c6274e4d48f00a2f020f59a0d_8721961523314035198.jpeg" alt="Offizielles Artikelcover"&gt;&lt;p&gt;hier findest du Details zur Aktualisierung auf Version 7.2 „Die Stunde der Zerstörung“ sowie zur Entschädigung dafür.&lt;/p&gt;</description>
+      <media:thumbnail url="https://upload-os-bbs.hoyolab.com/upload/2026/11/03/0/b28ca58c6274e4d48f00a2f020f59a0d_8721961523314035198.jpeg" />
     </item>
     <item>
       <title>Ankündigung der Wartung zur Aktualisierung auf Version 7.2</title>
-      <link>https://www.hoyolab.com/article/47283828</link>
+      <link>https://www.hoyolab.com/article/47283828?lang=de-de</link>
       <guid isPermaLink="true">https://www.hoyolab.com/article/47283828</guid>
       <pubDate>Mon, 02 Nov 2026 03:10:05 GMT</pubDate>
+      <teyvat:datum>02.11.2026</teyvat:datum>
       <author>HoYoLAB</author>
-      <description>&lt;img src="https://upload-os-bbs.hoyolab.com/upload/2026/10/29/0/3d047cb3a0ca43c9cc1b1699e45e3db6_7918677356227879889.jpeg?x-oss-process=image%2Fresize%2Cs_1000%2Fauto-orient%2C0%2Finterlace%2C1%2Fformat%2Cwebp%2Fquality%2Cq_70" alt="Artikelbild"&gt;&lt;p&gt;Lieber Reisender, die Entwickler werden am 2026/11/04 06:00 (UTC+8) Uhr eine Wartung zur Versionsaktualisierung durchführen. Nach der Wartung wird das Spiel auf die neue Version…&lt;/p&gt;</description>
-      <media:thumbnail url="https://upload-os-bbs.hoyolab.com/upload/2026/10/29/0/3d047cb3a0ca43c9cc1b1699e45e3db6_7918677356227879889.jpeg?x-oss-process=image%2Fresize%2Cs_1000%2Fauto-orient%2C0%2Finterlace%2C1%2Fformat%2Cwebp%2Fquality%2Cq_70" />
+      <teyvat:bildquelle>Offizielles Artikelcover</teyvat:bildquelle>
+      <description>&lt;img src="https://upload-os-bbs.hoyolab.com/upload/2026/10/29/0/3d047cb3a0ca43c9cc1b1699e45e3db6_4522690918698813167.jpeg" alt="Offizielles Artikelcover"&gt;&lt;p&gt;die Entwickler werden am 2026/11/04 06:00 (UTC+8) Uhr eine Wartung zur Versionsaktualisierung durchführen.&lt;/p&gt;</description>
+      <media:thumbnail url="https://upload-os-bbs.hoyolab.com/upload/2026/10/29/0/3d047cb3a0ca43c9cc1b1699e45e3db6_4522690918698813167.jpeg" />
     </item>
     <item>
       <title>Sei vorsichtig bei Phishing-Websites und schütze dein Konto</title>
-      <link>https://www.hoyolab.com/article/47247786</link>
+      <link>https://www.hoyolab.com/article/47247786?lang=de-de</link>
       <guid isPermaLink="true">https://www.hoyolab.com/article/47247786</guid>
       <pubDate>Fri, 30 Oct 2026 03:30:07 GMT</pubDate>
+      <teyvat:datum>30.10.2026</teyvat:datum>
       <author>HoYoLAB</author>
-      <description>&lt;img src="https://upload-os-bbs.hoyolab.com/upload/2026/10/29/0/75c578dfa23cdaaca34d423a13972be5_1766204740711026130.png?x-oss-process=image%2Fresize%2Cs_1000%2Fauto-orient%2C0%2Finterlace%2C1%2Fformat%2Cwebp%2Fquality%2Cq_70" alt="Artikelbild"&gt;&lt;p&gt;Lieber Reisender, in letzter Zeit haben wir festgestellt, dass es in einigen Regionen zu Fällen kommt, in denen Phishing-Websites die Konten von Reisenden stehlen. Um…&lt;/p&gt;</description>
-      <media:thumbnail url="https://upload-os-bbs.hoyolab.com/upload/2026/10/29/0/75c578dfa23cdaaca34d423a13972be5_1766204740711026130.png?x-oss-process=image%2Fresize%2Cs_1000%2Fauto-orient%2C0%2Finterlace%2C1%2Fformat%2Cwebp%2Fquality%2Cq_70" />
+      <teyvat:bildquelle>Offizielles Artikelcover</teyvat:bildquelle>
+      <description>&lt;img src="https://upload-os-bbs.hoyolab.com/upload/2026/10/29/0/75c578dfa23cdaaca34d423a13972be5_503317894391406611.png" alt="Offizielles Artikelcover"&gt;&lt;p&gt;in letzter Zeit haben wir festgestellt, dass es in einigen Regionen zu Fällen kommt, in denen Phishing-Websites die Konten von Reisenden stehlen.&lt;/p&gt;</description>
+      <media:thumbnail url="https://upload-os-bbs.hoyolab.com/upload/2026/10/29/0/75c578dfa23cdaaca34d423a13972be5_503317894391406611.png" />
     </item>
     <item>
       <title>Diskussionsraum zur Sondersendung zu Version 7.2! Verwobenes Schicksal ×500 zu gewinnen!</title>
-      <link>https://www.hoyolab.com/article/47175933</link>
+      <link>https://www.hoyolab.com/article/47175933?lang=de-de</link>
       <guid isPermaLink="true">https://www.hoyolab.com/article/47175933</guid>
       <pubDate>Fri, 23 Oct 2026 11:55:05 GMT</pubDate>
+      <teyvat:datum>23.10.2026</teyvat:datum>
       <author>HoYoLAB</author>
-      <description>&lt;img src="https://upload-os-bbs.hoyolab.com/upload/2026/11/05/f681c661f629473c136a3d6053eca5dc_3628261207952691279.png?x-oss-process=image%2Fresize%2Cs_1000%2Fauto-orient%2C0%2Finterlace%2C1%2Fformat%2Cwebp%2Fquality%2Cq_70" alt="Artikelbild"&gt;&lt;p&gt;Olah, Reisende! Genshin Impact wird bald auf die neue Version aktualisiert! Reden wir darüber, auf welche Inhalte ihr euch am meisten freut! YouTube: https://youtu.be/8XhQlIxJzUk Option…&lt;/p&gt;</description>
-      <media:thumbnail url="https://upload-os-bbs.hoyolab.com/upload/2026/11/05/f681c661f629473c136a3d6053eca5dc_3628261207952691279.png?x-oss-process=image%2Fresize%2Cs_1000%2Fauto-orient%2C0%2Finterlace%2C1%2Fformat%2Cwebp%2Fquality%2Cq_70" />
+      <teyvat:bildquelle>Offizielles Artikelcover</teyvat:bildquelle>
+      <description>&lt;img src="https://upload-os-bbs.hoyolab.com/upload/2026/10/23/cffba46d4110bb21dc830c5c6f2f88ae_7129814264561598851.jpg" alt="Offizielles Artikelcover"&gt;&lt;p&gt;Genshin Impact wird bald auf die neue Version aktualisiert! Reden wir darüber, auf welche Inhalte ihr euch am meisten freut!&lt;/p&gt;</description>
+      <media:thumbnail url="https://upload-os-bbs.hoyolab.com/upload/2026/10/23/cffba46d4110bb21dc830c5c6f2f88ae_7129814264561598851.jpg" />
     </item>
     <item>
       <title>Nimm an der Aktion teil, um die Chance auf „verwobenes Schicksal ×10“ zu erhalten!</title>
-      <link>https://www.hoyolab.com/article/47174982</link>
+      <link>https://www.hoyolab.com/article/47174982?lang=de-de</link>
       <guid isPermaLink="true">https://www.hoyolab.com/article/47174982</guid>
       <pubDate>Fri, 23 Oct 2026 10:06:05 GMT</pubDate>
+      <teyvat:datum>23.10.2026</teyvat:datum>
       <author>HoYoLAB</author>
-      <description>&lt;img src="https://upload-os-bbs.hoyolab.com/upload/2026/10/22/d01774aa341a76d3e733ee9b54b0a7d6_7046501312463457364.jpg?x-oss-process=image%2Fresize%2Cs_1000%2Fauto-orient%2C0%2Finterlace%2C1%2Fformat%2Cwebp%2Fquality%2Cq_70" alt="Artikelbild"&gt;&lt;p&gt;Reisende, die Sondersendung zu Version 7.2 beginnt in 2 Stunden! Die Sondersendung beginnt am 23.10.2026, 14:00 Uhr (UTC+2) &amp;gt;&amp;gt;&amp;gt; Auf Twitch Auf YouTube In dieser…&lt;/p&gt;</description>
-      <media:thumbnail url="https://upload-os-bbs.hoyolab.com/upload/2026/10/22/d01774aa341a76d3e733ee9b54b0a7d6_7046501312463457364.jpg?x-oss-process=image%2Fresize%2Cs_1000%2Fauto-orient%2C0%2Finterlace%2C1%2Fformat%2Cwebp%2Fquality%2Cq_70" />
+      <teyvat:bildquelle>Offizielles Artikelcover</teyvat:bildquelle>
+      <description>&lt;img src="https://upload-os-bbs.hoyolab.com/upload/2026/10/22/d01774aa341a76d3e733ee9b54b0a7d6_7046501312463457364.jpg" alt="Offizielles Artikelcover"&gt;&lt;p&gt;Reisende, die Sondersendung zu Version 7.2 beginnt in 2 Stunden!&lt;/p&gt;</description>
+      <media:thumbnail url="https://upload-os-bbs.hoyolab.com/upload/2026/10/22/d01774aa341a76d3e733ee9b54b0a7d6_7046501312463457364.jpg" />
     </item>
     <item>
       <title>Lieber Reisender, mehr Inhalte bei der Webaktion „Sternhelles Fest“ sind jetzt verfügbar. Nimm teil, um Geoden der Wiedererschaffung, Objekte von „Miliastra Wonderland“ und weitere Belohnungen zu erha</title>
-      <link>https://www.hoyolab.com/article/47163124</link>
+      <link>https://www.hoyolab.com/article/47163124?lang=de-de</link>
       <guid isPermaLink="true">https://www.hoyolab.com/article/47163124</guid>
       <pubDate>Thu, 22 Oct 2026 07:00:06 GMT</pubDate>
+      <teyvat:datum>22.10.2026</teyvat:datum>
       <author>HoYoLAB</author>
-      <description>&lt;img src="https://upload-os-bbs.hoyolab.com/upload/2026/10/22/0/47d0b7b56e7d85c86a9ed24bdcc6e408_6443032341621404959.jpeg?x-oss-process=image%2Fresize%2Cs_1000%2Fauto-orient%2C0%2Finterlace%2C1%2Fformat%2Cwebp%2Fquality%2Cq_70" alt="Artikelbild"&gt;&lt;p&gt;&amp;gt;&amp;gt; An der Aktion teilnehmen &amp;lt;&amp;lt; - Teilnahmebedingung - Du musst mindestens Abenteuerstufe 1 erreicht haben, um an der Aktion teilnehmen zu dürfen. Hinweis: Die…&lt;/p&gt;</description>
-      <media:thumbnail url="https://upload-os-bbs.hoyolab.com/upload/2026/10/22/0/47d0b7b56e7d85c86a9ed24bdcc6e408_6443032341621404959.jpeg?x-oss-process=image%2Fresize%2Cs_1000%2Fauto-orient%2C0%2Finterlace%2C1%2Fformat%2Cwebp%2Fquality%2Cq_70" />
+      <teyvat:bildquelle>Offizielles Artikelcover</teyvat:bildquelle>
+      <description>&lt;img src="https://upload-os-bbs.hoyolab.com/upload/2026/10/22/0/47d0b7b56e7d85c86a9ed24bdcc6e408_8396321749847766192.jpeg" alt="Offizielles Artikelcover"&gt;&lt;p&gt;&amp;gt;&amp;gt; An der Aktion teilnehmen &amp;lt;&amp;lt; - Teilnahmebedingung - Du musst mindestens Abenteuerstufe 1 erreicht haben, um an der Aktion teilnehmen zu dürfen.&lt;/p&gt;</description>
+      <media:thumbnail url="https://upload-os-bbs.hoyolab.com/upload/2026/10/22/0/47d0b7b56e7d85c86a9ed24bdcc6e408_8396321749847766192.jpeg" />
     </item>
     <item>
       <title>Aktion in Version 7.1: Teile das HoYoverse-Aufladezentrum und gewinne Urgestein – Phase 2</title>
-      <link>https://www.hoyolab.com/article/47066240</link>
+      <link>https://www.hoyolab.com/article/47066240?lang=de-de</link>
       <guid isPermaLink="true">https://www.hoyolab.com/article/47066240</guid>
       <pubDate>Tue, 13 Oct 2026 04:00:06 GMT</pubDate>
+      <teyvat:datum>13.10.2026</teyvat:datum>
       <author>HoYoLAB</author>
-      <description>&lt;img src="https://upload-os-bbs.hoyolab.com/upload/2026/10/10/c01f504af65187f28e09f0c1b8202605_5220619090344572365.jpg?x-oss-process=image%2Fresize%2Cs_1000%2Fauto-orient%2C0%2Finterlace%2C1%2Fformat%2Cwebp%2Fquality%2Cq_70" alt="Artikelbild"&gt;&lt;p&gt;Olah, Reisender! Die Aktion zum Teilen im HoYoverse-Aufladezentrum in Version 7.1 startet mit zusätzlichen attraktiveren Belohnungen! Besuche das Aufladezentrum und erhalte beim ersten Aufladen nach…&lt;/p&gt;</description>
-      <media:thumbnail url="https://upload-os-bbs.hoyolab.com/upload/2026/10/10/c01f504af65187f28e09f0c1b8202605_5220619090344572365.jpg?x-oss-process=image%2Fresize%2Cs_1000%2Fauto-orient%2C0%2Finterlace%2C1%2Fformat%2Cwebp%2Fquality%2Cq_70" />
+      <teyvat:bildquelle>Offizielles Artikelcover</teyvat:bildquelle>
+      <description>&lt;img src="https://upload-os-bbs.hoyolab.com/upload/2026/10/10/2d12081678f4c4b3cf13c4590e8fbce6_6202374862452464202.jpg" alt="Offizielles Artikelcover"&gt;&lt;p&gt;Die Aktion zum Teilen im HoYoverse-Aufladezentrum in Version 7.1 startet mit zusätzlichen attraktiveren Belohnungen!&lt;/p&gt;</description>
+      <media:thumbnail url="https://upload-os-bbs.hoyolab.com/upload/2026/10/10/2d12081678f4c4b3cf13c4590e8fbce6_6202374862452464202.jpg" />
     </item>
     <item>
       <title>Urgestein-Belohnungen: Nimm an der Themenaktion zu Skirk und Escoffier teil und gewinne Urgestein!</title>
-      <link>https://www.hoyolab.com/article/47066235</link>
+      <link>https://www.hoyolab.com/article/47066235?lang=de-de</link>
       <guid isPermaLink="true">https://www.hoyolab.com/article/47066235</guid>
       <pubDate>Tue, 13 Oct 2026 03:59:06 GMT</pubDate>
+      <teyvat:datum>13.10.2026</teyvat:datum>
       <author>HoYoLAB</author>
-      <description>&lt;img src="https://upload-os-bbs.hoyolab.com/upload/2026/10/10/a7b29dfa4f456c0dd3ed9219ab8278fa_2149839197308779076.png?x-oss-process=image%2Fresize%2Cs_1000%2Fauto-orient%2C0%2Finterlace%2C1%2Fformat%2Cwebp%2Fquality%2Cq_70" alt="Artikelbild"&gt;&lt;p&gt;Olah, Reisende! Nimm an den Diskussionen zu den Figuren teil, um Profilbildrahmen zu erhalten. Außerdem hast du die Chance, Urgestein zu gewinnen! Themenaktion zu Skirk…&lt;/p&gt;</description>
-      <media:thumbnail url="https://upload-os-bbs.hoyolab.com/upload/2026/10/10/a7b29dfa4f456c0dd3ed9219ab8278fa_2149839197308779076.png?x-oss-process=image%2Fresize%2Cs_1000%2Fauto-orient%2C0%2Finterlace%2C1%2Fformat%2Cwebp%2Fquality%2Cq_70" />
+      <teyvat:bildquelle>Offizielles Artikelcover</teyvat:bildquelle>
+      <description>&lt;img src="https://upload-os-bbs.hoyolab.com/upload/2026/10/10/164a7a289cc80bb2409b1cd02432738e_8622480176853882861.jpg" alt="Offizielles Artikelcover"&gt;&lt;p&gt;Nimm an den Diskussionen zu den Figuren teil, um Profilbildrahmen zu erhalten. Außerdem hast du die Chance, Urgestein zu gewinnen!&lt;/p&gt;</description>
+      <media:thumbnail url="https://upload-os-bbs.hoyolab.com/upload/2026/10/10/164a7a289cc80bb2409b1cd02432738e_8622480176853882861.jpg" />
     </item>
     <item>
       <title>Die Webaktion „Sternhelles Fest“ von Miliastra Wonderland von Genshin Impact ist für begrenzte Zeit verfügbar!</title>
-      <link>https://www.hoyolab.com/article/46928428</link>
+      <link>https://www.hoyolab.com/article/46928428?lang=de-de</link>
       <guid isPermaLink="true">https://www.hoyolab.com/article/46928428</guid>
       <pubDate>Fri, 02 Oct 2026 02:00:06 GMT</pubDate>
+      <teyvat:datum>02.10.2026</teyvat:datum>
       <author>HoYoLAB</author>
-      <description>&lt;img src="https://upload-os-bbs.hoyolab.com/upload/2026/09/30/0/b9825b05239b4f9bc29afdeededf7e4d_561104824175158245.jpeg?x-oss-process=image%2Fresize%2Cs_1000%2Fauto-orient%2C0%2Finterlace%2C1%2Fformat%2Cwebp%2Fquality%2Cq_70" alt="Artikelbild"&gt;&lt;p&gt;&amp;gt;&amp;gt; An der Aktion teilnehmen &amp;lt;&amp;lt; - Aktionszeitraum - 1. Oktober 2026 bis 3. November 2026, 4:00:00 Uhr (UTC+8) * Nach dem Ende der Aktion…&lt;/p&gt;</description>
-      <media:thumbnail url="https://upload-os-bbs.hoyolab.com/upload/2026/09/30/0/b9825b05239b4f9bc29afdeededf7e4d_561104824175158245.jpeg?x-oss-process=image%2Fresize%2Cs_1000%2Fauto-orient%2C0%2Finterlace%2C1%2Fformat%2Cwebp%2Fquality%2Cq_70" />
+      <teyvat:bildquelle>Offizielles Artikelcover</teyvat:bildquelle>
+      <description>&lt;img src="https://upload-os-bbs.hoyolab.com/upload/2026/09/30/0/b9825b05239b4f9bc29afdeededf7e4d_7695172113761490138.jpeg" alt="Offizielles Artikelcover"&gt;&lt;p&gt;&amp;gt;&amp;gt; An der Aktion teilnehmen &amp;lt;&amp;lt; - Aktionszeitraum - 1. Oktober 2026 bis 3.&lt;/p&gt;</description>
+      <media:thumbnail url="https://upload-os-bbs.hoyolab.com/upload/2026/09/30/0/b9825b05239b4f9bc29afdeededf7e4d_7695172113761490138.jpeg" />
     </item>
     <item>
       <title>Die Webaktion „Jubiläums-Erinnerungsalbum“ ist zeitlich begrenzt verfügbar.</title>
-      <link>https://www.hoyolab.com/article/46863658</link>
+      <link>https://www.hoyolab.com/article/46863658?lang=de-de</link>
       <guid isPermaLink="true">https://www.hoyolab.com/article/46863658</guid>
       <pubDate>Mon, 28 Sep 2026 04:00:10 GMT</pubDate>
+      <teyvat:datum>28.09.2026</teyvat:datum>
       <author>HoYoLAB</author>
-      <description>&lt;img src="https://upload-os-bbs.hoyolab.com/upload/2026/09/24/1dbef119a79f90d2488fc85c8dea1979_5526861953069909742.jpg?x-oss-process=image%2Fresize%2Cs_1000%2Fauto-orient%2C0%2Finterlace%2C1%2Fformat%2Cwebp%2Fquality%2Cq_70" alt="Artikelbild"&gt;&lt;p&gt;&amp;gt;&amp;gt; An der Aktion teilnehmen &amp;lt;&amp;lt; - Aktionszeitraum - 28. September 2026 bis 18. Oktober 2026, 23:59 Uhr (UTC+8) - Teilnahmebedingung - Abenteuerstufe 10 -…&lt;/p&gt;</description>
-      <media:thumbnail url="https://upload-os-bbs.hoyolab.com/upload/2026/09/24/1dbef119a79f90d2488fc85c8dea1979_5526861953069909742.jpg?x-oss-process=image%2Fresize%2Cs_1000%2Fauto-orient%2C0%2Finterlace%2C1%2Fformat%2Cwebp%2Fquality%2Cq_70" />
+      <teyvat:bildquelle>Offizielles Artikelcover</teyvat:bildquelle>
+      <description>&lt;img src="https://upload-os-bbs.hoyolab.com/upload/2026/09/24/1dbef119a79f90d2488fc85c8dea1979_5438012952798670098.jpg" alt="Offizielles Artikelcover"&gt;&lt;p&gt;&amp;gt;&amp;gt; An der Aktion teilnehmen &amp;lt;&amp;lt; - Aktionszeitraum - 28. September 2026 bis 18.&lt;/p&gt;</description>
+      <media:thumbnail url="https://upload-os-bbs.hoyolab.com/upload/2026/09/24/1dbef119a79f90d2488fc85c8dea1979_5438012952798670098.jpg" />
     </item>
     <item>
       <title>Kommentaraktion zum 6. Jubiläum von Genshin Impact! Gewinne den Mondsegen (Anzahl nicht begrenzt)!</title>
-      <link>https://www.hoyolab.com/article/46863656</link>
+      <link>https://www.hoyolab.com/article/46863656?lang=de-de</link>
       <guid isPermaLink="true">https://www.hoyolab.com/article/46863656</guid>
       <pubDate>Mon, 28 Sep 2026 04:00:07 GMT</pubDate>
+      <teyvat:datum>28.09.2026</teyvat:datum>
       <author>HoYoLAB</author>
-      <description>&lt;img src="https://upload-os-bbs.hoyolab.com/upload/2026/09/24/bb1cc30389841bf5a61d6ee5721985c1_5107395285758728532.png" alt="Artikelbild"&gt;&lt;p&gt;Olah, Reisende! Die Kommentaraktion zum 6. Jubiläum von Genshin Impact hat begonnen! Hinterlasse einen Kommentar im Kommentarbereich und erhalte die Chance auf „Mondsegen“ von Genshin…&lt;/p&gt;</description>
-      <media:thumbnail url="https://upload-os-bbs.hoyolab.com/upload/2026/09/24/bb1cc30389841bf5a61d6ee5721985c1_5107395285758728532.png" />
+      <teyvat:bildquelle>Offizielles Artikelcover</teyvat:bildquelle>
+      <description>&lt;img src="https://upload-os-bbs.hoyolab.com/upload/2026/09/24/4e44f1eb196260bd5f2e5bb881fbf0d1_5383623084052875719.png" alt="Offizielles Artikelcover"&gt;&lt;p&gt;Die Kommentaraktion zum 6. Jubiläum von Genshin Impact hat begonnen! Hinterlasse einen Kommentar im Kommentarbereich und erhalte die Chance auf „Mondsegen“ von Genshin Impact!&lt;/p&gt;</description>
+      <media:thumbnail url="https://upload-os-bbs.hoyolab.com/upload/2026/09/24/4e44f1eb196260bd5f2e5bb881fbf0d1_5383623084052875719.png" />
     </item>
     <item>
       <title>Die Beitragsaktion der Talent-Kolumne von Version 7.1 beginnt! Teile deine Ansichten zu Levels, um Belohnungen zu gewinnen.</title>
-      <link>https://www.hoyolab.com/article/46800042</link>
+      <link>https://www.hoyolab.com/article/46800042?lang=de-de</link>
       <guid isPermaLink="true">https://www.hoyolab.com/article/46800042</guid>
       <pubDate>Wed, 23 Sep 2026 10:00:06 GMT</pubDate>
+      <teyvat:datum>23.09.2026</teyvat:datum>
       <author>HoYoLAB</author>
-      <description>&lt;img src="https://upload-os-bbs.hoyolab.com/upload/2026/09/23/265e312614f23e6c3e163fc1e9583d37_7593670506588959184.png?x-oss-process=image%2Fresize%2Cs_1000%2Fauto-orient%2C0%2Finterlace%2C1%2Fformat%2Cwebp%2Fquality%2Cq_70" alt="Artikelbild"&gt;&lt;p&gt;Hallo, Reisender! Version 7.1 ist jetzt verfügbar. Teile deine Ansichten zu Levels, um Urgestein und Arkane Keilsteine zu gewinnen! Aktionszeitraum 23. September 2026 bis 3.…&lt;/p&gt;</description>
-      <media:thumbnail url="https://upload-os-bbs.hoyolab.com/upload/2026/09/23/265e312614f23e6c3e163fc1e9583d37_7593670506588959184.png?x-oss-process=image%2Fresize%2Cs_1000%2Fauto-orient%2C0%2Finterlace%2C1%2Fformat%2Cwebp%2Fquality%2Cq_70" />
+      <teyvat:bildquelle>Offizielles Artikelcover</teyvat:bildquelle>
+      <description>&lt;img src="https://upload-os-bbs.hoyolab.com/upload/2026/09/23/0e2441d877383aa1f12effd7606303d3_6171366292787047272.jpg" alt="Offizielles Artikelcover"&gt;&lt;p&gt;Version 7.1 ist jetzt verfügbar. Teile deine Ansichten zu Levels, um Urgestein und Arkane Keilsteine zu gewinnen! Aktionszeitraum 23. September 2026 bis 3.&lt;/p&gt;</description>
+      <media:thumbnail url="https://upload-os-bbs.hoyolab.com/upload/2026/09/23/0e2441d877383aa1f12effd7606303d3_6171366292787047272.jpg" />
     </item>
     <item>
       <title>V7.1 Bekannte Probleme und Aktualisierung</title>
-      <link>https://www.hoyolab.com/article/46794217</link>
+      <link>https://www.hoyolab.com/article/46794217?lang=de-de</link>
       <guid isPermaLink="true">https://www.hoyolab.com/article/46794217</guid>
       <pubDate>Wed, 23 Sep 2026 03:36:54 GMT</pubDate>
+      <teyvat:datum>23.09.2026</teyvat:datum>
       <author>HoYoLAB</author>
-      <description>&lt;img src="https://upload-os-bbs.hoyolab.com/upload/2026/09/23/0/46bd45d2e1348548b7190fac1d65c252_6017258749475485311.webp" alt="Artikelbild"&gt;&lt;p&gt;Lieber Reisender, um allen ein besseres Spielerlebnis zu bieten, werden die Entwickler die Rückmeldungen der Reisenden ernst nehmen und das Spiel dementsprechend verbessern und anpassen…&lt;/p&gt;</description>
+      <teyvat:bildquelle>Offizielles Artikelcover</teyvat:bildquelle>
+      <description>&lt;img src="https://upload-os-bbs.hoyolab.com/upload/2026/09/23/0/46bd45d2e1348548b7190fac1d65c252_6017258749475485311.webp" alt="Offizielles Artikelcover"&gt;&lt;p&gt;um allen ein besseres Spielerlebnis zu bieten, werden die Entwickler die Rückmeldungen der Reisenden ernst nehmen und das Spiel dementsprechend verbessern und anpassen sowie bekannte…&lt;/p&gt;</description>
       <media:thumbnail url="https://upload-os-bbs.hoyolab.com/upload/2026/09/23/0/46bd45d2e1348548b7190fac1d65c252_6017258749475485311.webp" />
     </item>
     <item>
       <title>Urgestein-Belohnungen: Nimm an den Themenaktionen zu Vesna und Vodyanitsa teil und gewinne Urgestein</title>
-      <link>https://www.hoyolab.com/article/46792782</link>
+      <link>https://www.hoyolab.com/article/46792782?lang=de-de</link>
       <guid isPermaLink="true">https://www.hoyolab.com/article/46792782</guid>
       <pubDate>Wed, 23 Sep 2026 02:00:10 GMT</pubDate>
+      <teyvat:datum>23.09.2026</teyvat:datum>
       <author>HoYoLAB</author>
-      <description>&lt;img src="https://upload-os-bbs.hoyolab.com/upload/2026/09/21/5d5e0c90e18b4d1e08df2b485aaa5595_6152864325719060219.jpg?x-oss-process=image%2Fresize%2Cs_1000%2Fauto-orient%2C0%2Finterlace%2C1%2Fformat%2Cwebp%2Fquality%2Cq_70" alt="Artikelbild"&gt;&lt;p&gt;Olah, Reisende! Nimm an den Diskussionen zu den Figuren teil, um Profilbildrahmen zu erhalten. Außerdem hast du die Chance, Urgestein zu gewinnen! Themenaktion zu Vesna…&lt;/p&gt;</description>
-      <media:thumbnail url="https://upload-os-bbs.hoyolab.com/upload/2026/09/21/5d5e0c90e18b4d1e08df2b485aaa5595_6152864325719060219.jpg?x-oss-process=image%2Fresize%2Cs_1000%2Fauto-orient%2C0%2Finterlace%2C1%2Fformat%2Cwebp%2Fquality%2Cq_70" />
+      <teyvat:bildquelle>Offizielles Artikelcover</teyvat:bildquelle>
+      <description>&lt;img src="https://upload-os-bbs.hoyolab.com/upload/2026/09/21/cdf20ad3b76270d61706848a6e24c10e_6883230501144279926.jpg" alt="Offizielles Artikelcover"&gt;&lt;p&gt;Nimm an den Diskussionen zu den Figuren teil, um Profilbildrahmen zu erhalten. Außerdem hast du die Chance, Urgestein zu gewinnen! Themenaktion zu Vesna Was?&lt;/p&gt;</description>
+      <media:thumbnail url="https://upload-os-bbs.hoyolab.com/upload/2026/09/21/cdf20ad3b76270d61706848a6e24c10e_6883230501144279926.jpg" />
     </item>
     <item>
       <title>Aktion in Version 7.1: Teile das HoYoverse-Aufladezentrum und gewinne Urgestein – Phase 1</title>
-      <link>https://www.hoyolab.com/article/46792780</link>
+      <link>https://www.hoyolab.com/article/46792780?lang=de-de</link>
       <guid isPermaLink="true">https://www.hoyolab.com/article/46792780</guid>
       <pubDate>Wed, 23 Sep 2026 02:00:06 GMT</pubDate>
+      <teyvat:datum>23.09.2026</teyvat:datum>
       <author>HoYoLAB</author>
-      <description>&lt;img src="https://upload-os-bbs.hoyolab.com/upload/2026/09/18/455bf710a2f537bae7d659e8750a1f0e_7656116195831389547.jpg" alt="Artikelbild"&gt;&lt;p&gt;Olah, Reisender! Das offizielle HoYoverse-Aufladezentrum von Genshin Impact ist in Version 7.1 online! Besuche das Aufladezentrum und erhalte beim ersten Aufladen nach dem Start der…&lt;/p&gt;</description>
-      <media:thumbnail url="https://upload-os-bbs.hoyolab.com/upload/2026/09/18/455bf710a2f537bae7d659e8750a1f0e_7656116195831389547.jpg" />
+      <teyvat:bildquelle>Offizielles Artikelcover</teyvat:bildquelle>
+      <description>&lt;img src="https://upload-os-bbs.hoyolab.com/upload/2026/09/18/f578066dbc3a0fbf3a19a3911ecc8c0d_3509455948233317963.jpg" alt="Offizielles Artikelcover"&gt;&lt;p&gt;Das offizielle HoYoverse-Aufladezentrum von Genshin Impact ist in Version 7.1 online!&lt;/p&gt;</description>
+      <media:thumbnail url="https://upload-os-bbs.hoyolab.com/upload/2026/09/18/f578066dbc3a0fbf3a19a3911ecc8c0d_3509455948233317963.jpg" />
     </item>
     <item>
       <title>Erläuterungen zur Aktualisierung auf Version 7.1 „Ein Requiem für die Unterwelt“</title>
-      <link>https://www.hoyolab.com/article/46791577</link>
+      <link>https://www.hoyolab.com/article/46791577?lang=de-de</link>
       <guid isPermaLink="true">https://www.hoyolab.com/article/46791577</guid>
       <pubDate>Tue, 22 Sep 2026 23:00:02 GMT</pubDate>
+      <teyvat:datum>22.09.2026</teyvat:datum>
       <author>HoYoLAB</author>
-      <description>&lt;img src="https://upload-os-bbs.hoyolab.com/upload/2026/09/22/0/1ca9873a4967237452a74a95e77ec67e_4587106393729755809.jpeg?x-oss-process=image%2Fresize%2Cs_1000%2Fauto-orient%2C0%2Finterlace%2C1%2Fformat%2Cwebp%2Fquality%2Cq_70" alt="Artikelbild"&gt;&lt;p&gt;Lieber Reisender, hier findest du Details zur Aktualisierung auf Version 7.1 „Ein Requiem für die Unterwelt“ sowie zur Entschädigung dafür. - Entschädigung - Entschädigung für…&lt;/p&gt;</description>
-      <media:thumbnail url="https://upload-os-bbs.hoyolab.com/upload/2026/09/22/0/1ca9873a4967237452a74a95e77ec67e_4587106393729755809.jpeg?x-oss-process=image%2Fresize%2Cs_1000%2Fauto-orient%2C0%2Finterlace%2C1%2Fformat%2Cwebp%2Fquality%2Cq_70" />
+      <teyvat:bildquelle>Offizielles Artikelcover</teyvat:bildquelle>
+      <description>&lt;img src="https://upload-os-bbs.hoyolab.com/upload/2026/09/22/0/1ca9873a4967237452a74a95e77ec67e_3507978586778093426.jpeg" alt="Offizielles Artikelcover"&gt;&lt;p&gt;hier findest du Details zur Aktualisierung auf Version 7.1 „Ein Requiem für die Unterwelt“ sowie zur Entschädigung dafür.&lt;/p&gt;</description>
+      <media:thumbnail url="https://upload-os-bbs.hoyolab.com/upload/2026/09/22/0/1ca9873a4967237452a74a95e77ec67e_3507978586778093426.jpeg" />
     </item>
     <item>
       <title>Ankündigung der Wartung zur Aktualisierung auf Version 7.1</title>
-      <link>https://www.hoyolab.com/article/46771203</link>
+      <link>https://www.hoyolab.com/article/46771203?lang=de-de</link>
       <guid isPermaLink="true">https://www.hoyolab.com/article/46771203</guid>
       <pubDate>Mon, 21 Sep 2026 03:10:08 GMT</pubDate>
+      <teyvat:datum>21.09.2026</teyvat:datum>
       <author>HoYoLAB</author>
-      <description>&lt;img src="https://upload-os-bbs.hoyolab.com/upload/2026/09/20/0/3d047cb3a0ca43c9cc1b1699e45e3db6_1542251093712022646.jpeg?x-oss-process=image%2Fresize%2Cs_1000%2Fauto-orient%2C0%2Finterlace%2C1%2Fformat%2Cwebp%2Fquality%2Cq_70" alt="Artikelbild"&gt;&lt;p&gt;Lieber Reisender, die Entwickler werden am 2026/09/23 06:00 (UTC+8) Uhr eine Wartung zur Versionsaktualisierung durchführen. Nach der Wartung wird das Spiel auf die neue Version…&lt;/p&gt;</description>
-      <media:thumbnail url="https://upload-os-bbs.hoyolab.com/upload/2026/09/20/0/3d047cb3a0ca43c9cc1b1699e45e3db6_1542251093712022646.jpeg?x-oss-process=image%2Fresize%2Cs_1000%2Fauto-orient%2C0%2Finterlace%2C1%2Fformat%2Cwebp%2Fquality%2Cq_70" />
+      <teyvat:bildquelle>Offizielles Artikelcover</teyvat:bildquelle>
+      <description>&lt;img src="https://upload-os-bbs.hoyolab.com/upload/2026/09/20/0/3d047cb3a0ca43c9cc1b1699e45e3db6_3505391520166234659.jpeg" alt="Offizielles Artikelcover"&gt;&lt;p&gt;die Entwickler werden am 2026/09/23 06:00 (UTC+8) Uhr eine Wartung zur Versionsaktualisierung durchführen.&lt;/p&gt;</description>
+      <media:thumbnail url="https://upload-os-bbs.hoyolab.com/upload/2026/09/20/0/3d047cb3a0ca43c9cc1b1699e45e3db6_3505391520166234659.jpeg" />
     </item>
     <item>
       <title>Zurücksetzung der Verdopplung des Ertrags beim ersten Aufladen bei Genshin Impact</title>
-      <link>https://www.hoyolab.com/article/46701187</link>
+      <link>https://www.hoyolab.com/article/46701187?lang=de-de</link>
       <guid isPermaLink="true">https://www.hoyolab.com/article/46701187</guid>
       <pubDate>Tue, 15 Sep 2026 04:00:03 GMT</pubDate>
+      <teyvat:datum>15.09.2026</teyvat:datum>
       <author>HoYoLAB</author>
-      <description>&lt;img src="https://upload-os-bbs.hoyolab.com/upload/2026/09/14/26a905e55e338656a7088cf152f804ac_4895551770082368113.jpg?x-oss-process=image%2Fresize%2Cs_1000%2Fauto-orient%2C0%2Finterlace%2C1%2Fformat%2Cwebp%2Fquality%2Cq_70" alt="Artikelbild"&gt;&lt;p&gt;Die Verdopplung der Erträge beim ersten Aufladen wird nach der Aktualisierung auf Version 7.1 von Genshin Impact zurückgesetzt. Alle Aufladeboni für jeden Aufladewert im Fenster…&lt;/p&gt;</description>
-      <media:thumbnail url="https://upload-os-bbs.hoyolab.com/upload/2026/09/14/26a905e55e338656a7088cf152f804ac_4895551770082368113.jpg?x-oss-process=image%2Fresize%2Cs_1000%2Fauto-orient%2C0%2Finterlace%2C1%2Fformat%2Cwebp%2Fquality%2Cq_70" />
+      <teyvat:bildquelle>Offizielles Artikelcover</teyvat:bildquelle>
+      <description>&lt;img src="https://upload-os-bbs.hoyolab.com/upload/2026/09/14/26a905e55e338656a7088cf152f804ac_7710372894445072610.jpg" alt="Offizielles Artikelcover"&gt;&lt;p&gt;Die Verdopplung der Erträge beim ersten Aufladen wird nach der Aktualisierung auf Version 7.1 von Genshin Impact zurückgesetzt.&lt;/p&gt;</description>
+      <media:thumbnail url="https://upload-os-bbs.hoyolab.com/upload/2026/09/14/26a905e55e338656a7088cf152f804ac_7710372894445072610.jpg" />
     </item>
     <item>
       <title>V7.0 Bekannte Probleme und Aktualisierung</title>
-      <link>https://www.hoyolab.com/article/46236390</link>
+      <link>https://www.hoyolab.com/article/46236390?lang=de-de</link>
       <guid isPermaLink="true">https://www.hoyolab.com/article/46236390</guid>
       <pubDate>Wed, 12 Aug 2026 03:29:54 GMT</pubDate>
+      <teyvat:datum>12.08.2026</teyvat:datum>
       <author>HoYoLAB</author>
-      <description>&lt;img src="https://upload-os-bbs.hoyolab.com/upload/2026/08/12/0/176dd300a313862f55656aebb8484da4_2668243770897068789.webp" alt="Artikelbild"&gt;&lt;p&gt;Lieber Reisender, um allen ein besseres Spielerlebnis zu bieten, werden die Entwickler die Rückmeldungen der Reisenden ernst nehmen und das Spiel dementsprechend verbessern und anpassen…&lt;/p&gt;</description>
+      <teyvat:bildquelle>Offizielles Artikelcover</teyvat:bildquelle>
+      <description>&lt;img src="https://upload-os-bbs.hoyolab.com/upload/2026/08/12/0/176dd300a313862f55656aebb8484da4_2668243770897068789.webp" alt="Offizielles Artikelcover"&gt;&lt;p&gt;um allen ein besseres Spielerlebnis zu bieten, werden die Entwickler die Rückmeldungen der Reisenden ernst nehmen und das Spiel dementsprechend verbessern und anpassen sowie bekannte…&lt;/p&gt;</description>
       <media:thumbnail url="https://upload-os-bbs.hoyolab.com/upload/2026/08/12/0/176dd300a313862f55656aebb8484da4_2668243770897068789.webp" />
     </item>
     <item>
       <title>Erläuterungen zur Aktualisierung auf Version 7.0 „Gottverlassenes Land des Schnees“</title>
-      <link>https://www.hoyolab.com/article/46233468</link>
+      <link>https://www.hoyolab.com/article/46233468?lang=de-de</link>
       <guid isPermaLink="true">https://www.hoyolab.com/article/46233468</guid>
       <pubDate>Tue, 11 Aug 2026 23:00:03 GMT</pubDate>
+      <teyvat:datum>11.08.2026</teyvat:datum>
       <author>HoYoLAB</author>
-      <description>&lt;img src="https://upload-os-bbs.hoyolab.com/upload/2026/08/11/0/629621c09edd77a025fa4aee531b7fc9_136753166785946261.jpeg?x-oss-process=image%2Fresize%2Cs_1000%2Fauto-orient%2C0%2Finterlace%2C1%2Fformat%2Cwebp%2Fquality%2Cq_70" alt="Artikelbild"&gt;&lt;p&gt;Lieber Reisender, hier findest du Details zur Aktualisierung auf Version 7.0 „Gottverlassenes Land des Schnees“ sowie zur Entschädigung dafür. - Entschädigung - Entschädigung für Serverpause…&lt;/p&gt;</description>
-      <media:thumbnail url="https://upload-os-bbs.hoyolab.com/upload/2026/08/11/0/629621c09edd77a025fa4aee531b7fc9_136753166785946261.jpeg?x-oss-process=image%2Fresize%2Cs_1000%2Fauto-orient%2C0%2Finterlace%2C1%2Fformat%2Cwebp%2Fquality%2Cq_70" />
+      <teyvat:bildquelle>Offizielles Artikelcover</teyvat:bildquelle>
+      <description>&lt;img src="https://upload-os-bbs.hoyolab.com/upload/2026/08/11/0/629621c09edd77a025fa4aee531b7fc9_933067862344729479.jpeg" alt="Offizielles Artikelcover"&gt;&lt;p&gt;hier findest du Details zur Aktualisierung auf Version 7.0 „Gottverlassenes Land des Schnees“ sowie zur Entschädigung dafür.&lt;/p&gt;</description>
+      <media:thumbnail url="https://upload-os-bbs.hoyolab.com/upload/2026/08/11/0/629621c09edd77a025fa4aee531b7fc9_933067862344729479.jpeg" />
     </item>
     <item>
       <title>Ankündigung der Wartung zur Aktualisierung auf Version 7.0</title>
-      <link>https://www.hoyolab.com/article/46208157</link>
+      <link>https://www.hoyolab.com/article/46208157?lang=de-de</link>
       <guid isPermaLink="true">https://www.hoyolab.com/article/46208157</guid>
       <pubDate>Mon, 10 Aug 2026 03:10:04 GMT</pubDate>
+      <teyvat:datum>10.08.2026</teyvat:datum>
       <author>HoYoLAB</author>
-      <description>&lt;img src="https://upload-os-bbs.hoyolab.com/upload/2026/08/07/0/3d047cb3a0ca43c9cc1b1699e45e3db6_7393569993496254892.jpeg?x-oss-process=image%2Fresize%2Cs_1000%2Fauto-orient%2C0%2Finterlace%2C1%2Fformat%2Cwebp%2Fquality%2Cq_70" alt="Artikelbild"&gt;&lt;p&gt;Lieber Reisender, die Entwickler werden am 2026/08/12 06:00 (UTC+8) Uhr eine Wartung zur Versionsaktualisierung durchführen. Nach der Wartung wird das Spiel auf die neue Version…&lt;/p&gt;</description>
-      <media:thumbnail url="https://upload-os-bbs.hoyolab.com/upload/2026/08/07/0/3d047cb3a0ca43c9cc1b1699e45e3db6_7393569993496254892.jpeg?x-oss-process=image%2Fresize%2Cs_1000%2Fauto-orient%2C0%2Finterlace%2C1%2Fformat%2Cwebp%2Fquality%2Cq_70" />
+      <teyvat:bildquelle>Offizielles Artikelcover</teyvat:bildquelle>
+      <description>&lt;img src="https://upload-os-bbs.hoyolab.com/upload/2026/08/07/0/3d047cb3a0ca43c9cc1b1699e45e3db6_8132626928885954051.jpeg" alt="Offizielles Artikelcover"&gt;&lt;p&gt;die Entwickler werden am 2026/08/12 06:00 (UTC+8) Uhr eine Wartung zur Versionsaktualisierung durchführen.&lt;/p&gt;</description>
+      <media:thumbnail url="https://upload-os-bbs.hoyolab.com/upload/2026/08/07/0/3d047cb3a0ca43c9cc1b1699e45e3db6_8132626928885954051.jpeg" />
     </item>
     <item>
       <title>Vorankündigung zu den Systemanforderungen für Version 7.0 von Genshin Impact</title>
-      <link>https://www.hoyolab.com/article/45785814</link>
+      <link>https://www.hoyolab.com/article/45785814?lang=de-de</link>
       <guid isPermaLink="true">https://www.hoyolab.com/article/45785814</guid>
       <pubDate>Thu, 09 Jul 2026 04:10:05 GMT</pubDate>
+      <teyvat:datum>09.07.2026</teyvat:datum>
       <author>HoYoLAB</author>
-      <description>&lt;img src="https://upload-os-bbs.hoyolab.com/upload/2026/07/08/05c288b456815fbaf6aeb54f362f4f9f_3423164027924544581.png" alt="Artikelbild"&gt;&lt;p&gt;Lieber Reisender, Genshin Impact geht nun bald in sein sechstes Jahr nach der Veröffentlichung. Neben der fortlaufenden Aktualisierung der Inhalte und der Verbesserung der grafischen…&lt;/p&gt;</description>
+      <teyvat:bildquelle>Offizielles Artikelcover</teyvat:bildquelle>
+      <description>&lt;img src="https://upload-os-bbs.hoyolab.com/upload/2026/07/08/05c288b456815fbaf6aeb54f362f4f9f_3423164027924544581.png" alt="Offizielles Artikelcover"&gt;&lt;p&gt;Genshin Impact geht nun bald in sein sechstes Jahr nach der Veröffentlichung.&lt;/p&gt;</description>
       <media:thumbnail url="https://upload-os-bbs.hoyolab.com/upload/2026/07/08/05c288b456815fbaf6aeb54f362f4f9f_3423164027924544581.png" />
     </item>
     <item>
       <title>Erläuterungen zur Fehlerbehebung und Optimierung der Aktualisierung auf Version Luna VIII</title>
-      <link>https://www.hoyolab.com/article/45673007</link>
+      <link>https://www.hoyolab.com/article/45673007?lang=de-de</link>
       <guid isPermaLink="true">https://www.hoyolab.com/article/45673007</guid>
       <pubDate>Wed, 01 Jul 2026 04:05:01 GMT</pubDate>
+      <teyvat:datum>01.07.2026</teyvat:datum>
       <author>HoYoLAB</author>
-      <description>&lt;img src="https://upload-os-bbs.hoyolab.com/upload/2026/07/01/0/bfe66959745ad75df73bdd912cd2c5f8_1399501076831682415.webp" alt="Artikelbild"&gt;&lt;p&gt;Lieber Reisender, um allen ein besseres Spielerlebnis zu bieten, werden die Entwickler die Rückmeldungen der Reisenden ernst nehmen und das Spiel dementsprechend verbessern und anpassen…&lt;/p&gt;</description>
+      <teyvat:bildquelle>Offizielles Artikelcover</teyvat:bildquelle>
+      <description>&lt;img src="https://upload-os-bbs.hoyolab.com/upload/2026/07/01/0/bfe66959745ad75df73bdd912cd2c5f8_1399501076831682415.webp" alt="Offizielles Artikelcover"&gt;&lt;p&gt;um allen ein besseres Spielerlebnis zu bieten, werden die Entwickler die Rückmeldungen der Reisenden ernst nehmen und das Spiel dementsprechend verbessern und anpassen sowie bekannte…&lt;/p&gt;</description>
       <media:thumbnail url="https://upload-os-bbs.hoyolab.com/upload/2026/07/01/0/bfe66959745ad75df73bdd912cd2c5f8_1399501076831682415.webp" />
     </item>
     <item>
       <title>Erläuterungen zur Aktualisierung auf Version Luna VIII „‚Lied des leeren Mondes – Scherzo‘: Sommer! Heimkehr? Fontainale!“</title>
-      <link>https://www.hoyolab.com/article/45670084</link>
+      <link>https://www.hoyolab.com/article/45670084?lang=de-de</link>
       <guid isPermaLink="true">https://www.hoyolab.com/article/45670084</guid>
       <pubDate>Tue, 30 Jun 2026 23:00:03 GMT</pubDate>
+      <teyvat:datum>30.06.2026</teyvat:datum>
       <author>HoYoLAB</author>
-      <description>&lt;img src="https://upload-os-bbs.hoyolab.com/upload/2026/06/30/0/dd13313c834d3119380456137710999e_7903898425027728150.jpeg?x-oss-process=image%2Fresize%2Cs_1000%2Fauto-orient%2C0%2Finterlace%2C1%2Fformat%2Cwebp%2Fquality%2Cq_70" alt="Artikelbild"&gt;&lt;p&gt;Lieber Reisender, hier findest du Details zur Aktualisierung auf Version Luna VIII „‚Lied des leeren Mondes – Scherzo‘: Sommer! Heimkehr? Fontainale!“ sowie zur Entschädigung dafür.…&lt;/p&gt;</description>
-      <media:thumbnail url="https://upload-os-bbs.hoyolab.com/upload/2026/06/30/0/dd13313c834d3119380456137710999e_7903898425027728150.jpeg?x-oss-process=image%2Fresize%2Cs_1000%2Fauto-orient%2C0%2Finterlace%2C1%2Fformat%2Cwebp%2Fquality%2Cq_70" />
+      <teyvat:bildquelle>Offizielles Artikelcover</teyvat:bildquelle>
+      <description>&lt;img src="https://upload-os-bbs.hoyolab.com/upload/2026/06/30/0/dd13313c834d3119380456137710999e_7903898425027728150.jpeg" alt="Offizielles Artikelcover"&gt;&lt;p&gt;hier findest du Details zur Aktualisierung auf Version Luna VIII „‚Lied des leeren Mondes – Scherzo‘: Sommer! Heimkehr? Fontainale!“ sowie zur Entschädigung dafür.&lt;/p&gt;</description>
+      <media:thumbnail url="https://upload-os-bbs.hoyolab.com/upload/2026/06/30/0/dd13313c834d3119380456137710999e_7903898425027728150.jpeg" />
     </item>
     <item>
       <title>Ankündigung der Wartung zur Aktualisierung auf Version Luna VIII</title>
-      <link>https://www.hoyolab.com/article/45647248</link>
+      <link>https://www.hoyolab.com/article/45647248?lang=de-de</link>
       <guid isPermaLink="true">https://www.hoyolab.com/article/45647248</guid>
       <pubDate>Mon, 29 Jun 2026 03:10:07 GMT</pubDate>
+      <teyvat:datum>29.06.2026</teyvat:datum>
       <author>HoYoLAB</author>
-      <description>&lt;img src="https://upload-os-bbs.hoyolab.com/upload/2026/06/26/0/3d047cb3a0ca43c9cc1b1699e45e3db6_6113972118384372447.jpeg?x-oss-process=image%2Fresize%2Cs_1000%2Fauto-orient%2C0%2Finterlace%2C1%2Fformat%2Cwebp%2Fquality%2Cq_70" alt="Artikelbild"&gt;&lt;p&gt;Lieber Reisender, Die Entwickler werden am 2026/07/01 06:00 (UTC+8) Uhr eine Wartung zur Versionsaktualisierung durchführen. Nach der Wartung wird das Spiel auf die neue Version…&lt;/p&gt;</description>
-      <media:thumbnail url="https://upload-os-bbs.hoyolab.com/upload/2026/06/26/0/3d047cb3a0ca43c9cc1b1699e45e3db6_6113972118384372447.jpeg?x-oss-process=image%2Fresize%2Cs_1000%2Fauto-orient%2C0%2Finterlace%2C1%2Fformat%2Cwebp%2Fquality%2Cq_70" />
+      <teyvat:bildquelle>Offizielles Artikelcover</teyvat:bildquelle>
+      <description>&lt;img src="https://upload-os-bbs.hoyolab.com/upload/2026/06/26/0/3d047cb3a0ca43c9cc1b1699e45e3db6_5323895796587894316.jpeg" alt="Offizielles Artikelcover"&gt;&lt;p&gt;Die Entwickler werden am 2026/07/01 06:00 (UTC+8) Uhr eine Wartung zur Versionsaktualisierung durchführen.&lt;/p&gt;</description>
+      <media:thumbnail url="https://upload-os-bbs.hoyolab.com/upload/2026/06/26/0/3d047cb3a0ca43c9cc1b1699e45e3db6_5323895796587894316.jpeg" />
     </item>
     <item>
       <title>Erläuterung zu Problemen beim Anmelden im Spiel</title>
-      <link>https://www.hoyolab.com/article/45478660</link>
+      <link>https://www.hoyolab.com/article/45478660?lang=de-de</link>
       <guid isPermaLink="true">https://www.hoyolab.com/article/45478660</guid>
       <pubDate>Tue, 16 Jun 2026 04:24:47 GMT</pubDate>
+      <teyvat:datum>16.06.2026</teyvat:datum>
       <author>HoYoLAB</author>
-      <description>&lt;img src="https://upload-os-bbs.hoyolab.com/upload/2026/06/16/c80b1fe8b4b4fc21f6c817e2a46aa1f1_4326153349827156605.jpg?x-oss-process=image%2Fresize%2Cs_1000%2Fauto-orient%2C0%2Finterlace%2C1%2Fformat%2Cwebp%2Fquality%2Cq_70" alt="Artikelbild"&gt;&lt;p&gt;Lieber Reisender,das Anmeldeproblem wurde behoben und jeder kann sich jetzt wieder normal im Spiel anmelden. Vielen Dank für deine Geduld und Unterstützung! Wir bitten aufgrund…&lt;/p&gt;</description>
-      <media:thumbnail url="https://upload-os-bbs.hoyolab.com/upload/2026/06/16/c80b1fe8b4b4fc21f6c817e2a46aa1f1_4326153349827156605.jpg?x-oss-process=image%2Fresize%2Cs_1000%2Fauto-orient%2C0%2Finterlace%2C1%2Fformat%2Cwebp%2Fquality%2Cq_70" />
+      <teyvat:bildquelle>Offizielles Artikelcover</teyvat:bildquelle>
+      <description>&lt;img src="https://upload-os-bbs.hoyolab.com/upload/2026/06/16/c80b1fe8b4b4fc21f6c817e2a46aa1f1_4326153349827156605.jpg" alt="Offizielles Artikelcover"&gt;&lt;p&gt;das Anmeldeproblem wurde behoben und jeder kann sich jetzt wieder normal im Spiel anmelden. Vielen Dank für deine Geduld und Unterstützung!&lt;/p&gt;</description>
+      <media:thumbnail url="https://upload-os-bbs.hoyolab.com/upload/2026/06/16/c80b1fe8b4b4fc21f6c817e2a46aa1f1_4326153349827156605.jpg" />
     </item>
     <item>
       <title>Erläuterungen zur Fehlerbehebung und Optimierung der Aktualisierung auf Version Luna VII</title>
-      <link>https://www.hoyolab.com/article/45098549</link>
+      <link>https://www.hoyolab.com/article/45098549?lang=de-de</link>
       <guid isPermaLink="true">https://www.hoyolab.com/article/45098549</guid>
       <pubDate>Wed, 20 May 2026 03:28:39 GMT</pubDate>
+      <teyvat:datum>20.05.2026</teyvat:datum>
       <author>HoYoLAB</author>
-      <description>&lt;img src="https://upload-os-bbs.hoyolab.com/upload/2026/05/20/0/3fa195bd145f304c5c46f144084d5da8_3076373555641478378.webp" alt="Artikelbild"&gt;&lt;p&gt;Lieber Reisender, um allen ein besseres Spielerlebnis zu bieten, werden die Entwickler die Rückmeldungen der Reisenden ernst nehmen und das Spiel dementsprechend verbessern und anpassen…&lt;/p&gt;</description>
+      <teyvat:bildquelle>Offizielles Artikelcover</teyvat:bildquelle>
+      <description>&lt;img src="https://upload-os-bbs.hoyolab.com/upload/2026/05/20/0/3fa195bd145f304c5c46f144084d5da8_3076373555641478378.webp" alt="Offizielles Artikelcover"&gt;&lt;p&gt;um allen ein besseres Spielerlebnis zu bieten, werden die Entwickler die Rückmeldungen der Reisenden ernst nehmen und das Spiel dementsprechend verbessern und anpassen sowie bekannte…&lt;/p&gt;</description>
       <media:thumbnail url="https://upload-os-bbs.hoyolab.com/upload/2026/05/20/0/3fa195bd145f304c5c46f144084d5da8_3076373555641478378.webp" />
     </item>
     <item>
       <title>Erläuterungen zur Aktualisierung auf Version Luna VII „‚Lied des leeren Mondes – Andante‘: Wahrheit zwischen den Seiten von Purana“</title>
-      <link>https://www.hoyolab.com/article/45096719</link>
+      <link>https://www.hoyolab.com/article/45096719?lang=de-de</link>
       <guid isPermaLink="true">https://www.hoyolab.com/article/45096719</guid>
       <pubDate>Tue, 19 May 2026 23:00:04 GMT</pubDate>
+      <teyvat:datum>19.05.2026</teyvat:datum>
       <author>HoYoLAB</author>
-      <description>&lt;img src="https://upload-os-bbs.hoyolab.com/upload/2026/05/19/0/372675faae8d3ac289565484097bcdfb_940193415497881641.jpeg?x-oss-process=image%2Fresize%2Cs_1000%2Fauto-orient%2C0%2Finterlace%2C1%2Fformat%2Cwebp%2Fquality%2Cq_70" alt="Artikelbild"&gt;&lt;p&gt;Lieber Reisender, hier findest du Details zur Aktualisierung auf Version Luna VII „‚Lied des leeren Mondes – Andante‘: Wahrheit zwischen den Seiten von Purana“ sowie…&lt;/p&gt;</description>
-      <media:thumbnail url="https://upload-os-bbs.hoyolab.com/upload/2026/05/19/0/372675faae8d3ac289565484097bcdfb_940193415497881641.jpeg?x-oss-process=image%2Fresize%2Cs_1000%2Fauto-orient%2C0%2Finterlace%2C1%2Fformat%2Cwebp%2Fquality%2Cq_70" />
+      <teyvat:bildquelle>Offizielles Artikelcover</teyvat:bildquelle>
+      <description>&lt;img src="https://upload-os-bbs.hoyolab.com/upload/2026/05/19/0/372675faae8d3ac289565484097bcdfb_940193415497881641.jpeg" alt="Offizielles Artikelcover"&gt;&lt;p&gt;hier findest du Details zur Aktualisierung auf Version Luna VII „‚Lied des leeren Mondes – Andante‘: Wahrheit zwischen den Seiten von Purana“ sowie zur Entschädigung…&lt;/p&gt;</description>
+      <media:thumbnail url="https://upload-os-bbs.hoyolab.com/upload/2026/05/19/0/372675faae8d3ac289565484097bcdfb_940193415497881641.jpeg" />
     </item>
     <item>
       <title>Ankündigung der Wartung zur Aktualisierung auf Version Luna VII</title>
-      <link>https://www.hoyolab.com/article/45076465</link>
+      <link>https://www.hoyolab.com/article/45076465?lang=de-de</link>
       <guid isPermaLink="true">https://www.hoyolab.com/article/45076465</guid>
       <pubDate>Mon, 18 May 2026 03:10:06 GMT</pubDate>
+      <teyvat:datum>18.05.2026</teyvat:datum>
       <author>HoYoLAB</author>
-      <description>&lt;img src="https://upload-os-bbs.hoyolab.com/upload/2026/05/15/f7aa6ec7b401c3765d252e5646600bd0_2554491275551138544.jpg?x-oss-process=image%2Fresize%2Cs_1000%2Fauto-orient%2C0%2Finterlace%2C1%2Fformat%2Cwebp%2Fquality%2Cq_70" alt="Artikelbild"&gt;&lt;p&gt;Lieber Reisender, Die Entwickler werden am 2026/05/20 06:00 (UTC+8) Uhr eine Wartung zur Versionsaktualisierung durchführen. Nach der Wartung wird das Spiel auf die neue Version…&lt;/p&gt;</description>
-      <media:thumbnail url="https://upload-os-bbs.hoyolab.com/upload/2026/05/15/f7aa6ec7b401c3765d252e5646600bd0_2554491275551138544.jpg?x-oss-process=image%2Fresize%2Cs_1000%2Fauto-orient%2C0%2Finterlace%2C1%2Fformat%2Cwebp%2Fquality%2Cq_70" />
+      <teyvat:bildquelle>Offizielles Artikelcover</teyvat:bildquelle>
+      <description>&lt;img src="https://upload-os-bbs.hoyolab.com/upload/2026/05/15/f7aa6ec7b401c3765d252e5646600bd0_3670534940705585681.jpg" alt="Offizielles Artikelcover"&gt;&lt;p&gt;Die Entwickler werden am 2026/05/20 06:00 (UTC+8) Uhr eine Wartung zur Versionsaktualisierung durchführen.&lt;/p&gt;</description>
+      <media:thumbnail url="https://upload-os-bbs.hoyolab.com/upload/2026/05/15/f7aa6ec7b401c3765d252e5646600bd0_3670534940705585681.jpg" />
     </item>
     <item>
       <title>Erläuterungen zur Fehlerbehebung und Optimierung der Aktualisierung auf Version Luna VI</title>
-      <link>https://www.hoyolab.com/article/44546513</link>
+      <link>https://www.hoyolab.com/article/44546513?lang=de-de</link>
       <guid isPermaLink="true">https://www.hoyolab.com/article/44546513</guid>
       <pubDate>Wed, 08 Apr 2026 08:10:07 GMT</pubDate>
+      <teyvat:datum>08.04.2026</teyvat:datum>
       <author>HoYoLAB</author>
-      <description>&lt;img src="https://upload-os-bbs.hoyolab.com/upload/2026/04/08/bd050bea370ee3e824609b995c8d839d_7923297223742380114.png" alt="Artikelbild"&gt;&lt;p&gt;Lieber Reisender, um allen ein besseres Spielerlebnis zu bieten, werden die Entwickler die Rückmeldungen der Reisenden ernst nehmen und das Spiel dementsprechend verbessern und anpassen…&lt;/p&gt;</description>
+      <teyvat:bildquelle>Offizielles Artikelcover</teyvat:bildquelle>
+      <description>&lt;img src="https://upload-os-bbs.hoyolab.com/upload/2026/04/08/bd050bea370ee3e824609b995c8d839d_7923297223742380114.png" alt="Offizielles Artikelcover"&gt;&lt;p&gt;um allen ein besseres Spielerlebnis zu bieten, werden die Entwickler die Rückmeldungen der Reisenden ernst nehmen und das Spiel dementsprechend verbessern und anpassen sowie bekannte…&lt;/p&gt;</description>
       <media:thumbnail url="https://upload-os-bbs.hoyolab.com/upload/2026/04/08/bd050bea370ee3e824609b995c8d839d_7923297223742380114.png" />
     </item>
     <item>
       <title>Erläuterungen zur Aktualisierung auf Version Luna VI „‚Lied des leeren Mondes – Wirbeltanz‘: Vorhergesagte Heimkehr“</title>
-      <link>https://www.hoyolab.com/article/44539280</link>
+      <link>https://www.hoyolab.com/article/44539280?lang=de-de</link>
       <guid isPermaLink="true">https://www.hoyolab.com/article/44539280</guid>
       <pubDate>Tue, 07 Apr 2026 23:00:05 GMT</pubDate>
+      <teyvat:datum>07.04.2026</teyvat:datum>
       <author>HoYoLAB</author>
-      <description>&lt;img src="https://upload-os-bbs.hoyolab.com/upload/2026/04/07/0/b01c9277549198ed97122463cde64854_1468968262636024235.jpeg?x-oss-process=image%2Fresize%2Cs_1000%2Fauto-orient%2C0%2Finterlace%2C1%2Fformat%2Cwebp%2Fquality%2Cq_70" alt="Artikelbild"&gt;&lt;p&gt;Lieber Reisender, hier findest du Details zur Aktualisierung auf Version Luna VI „‚Lied des leeren Mondes – Wirbeltanz‘: Vorhergesagte Heimkehr“ sowie zur Entschädigung dafür. -…&lt;/p&gt;</description>
-      <media:thumbnail url="https://upload-os-bbs.hoyolab.com/upload/2026/04/07/0/b01c9277549198ed97122463cde64854_1468968262636024235.jpeg?x-oss-process=image%2Fresize%2Cs_1000%2Fauto-orient%2C0%2Finterlace%2C1%2Fformat%2Cwebp%2Fquality%2Cq_70" />
+      <teyvat:bildquelle>Offizielles Artikelcover</teyvat:bildquelle>
+      <description>&lt;img src="https://upload-os-bbs.hoyolab.com/upload/2026/04/07/0/b01c9277549198ed97122463cde64854_49810788696172553.jpeg" alt="Offizielles Artikelcover"&gt;&lt;p&gt;hier findest du Details zur Aktualisierung auf Version Luna VI „‚Lied des leeren Mondes – Wirbeltanz‘: Vorhergesagte Heimkehr“ sowie zur Entschädigung dafür.&lt;/p&gt;</description>
+      <media:thumbnail url="https://upload-os-bbs.hoyolab.com/upload/2026/04/07/0/b01c9277549198ed97122463cde64854_49810788696172553.jpeg" />
     </item>
     <item>
       <title>Ankündigung der Wartung zur Aktualisierung auf Version Luna VI</title>
-      <link>https://www.hoyolab.com/article/44512349</link>
+      <link>https://www.hoyolab.com/article/44512349?lang=de-de</link>
       <guid isPermaLink="true">https://www.hoyolab.com/article/44512349</guid>
       <pubDate>Mon, 06 Apr 2026 03:10:06 GMT</pubDate>
+      <teyvat:datum>06.04.2026</teyvat:datum>
       <author>HoYoLAB</author>
-      <description>&lt;img src="https://upload-os-bbs.hoyolab.com/upload/2026/04/03/0/3d047cb3a0ca43c9cc1b1699e45e3db6_3834709967579474197.jpeg" alt="Artikelbild"&gt;&lt;p&gt;Lieber Reisender, Die Entwickler werden am 2026/04/08 06:00 (UTC+8) Uhr eine Wartung zur Versionsaktualisierung durchführen. Nach der Wartung wird das Spiel auf die neue Version…&lt;/p&gt;</description>
+      <teyvat:bildquelle>Offizielles Artikelcover</teyvat:bildquelle>
+      <description>&lt;img src="https://upload-os-bbs.hoyolab.com/upload/2026/04/03/0/3d047cb3a0ca43c9cc1b1699e45e3db6_3834709967579474197.jpeg" alt="Offizielles Artikelcover"&gt;&lt;p&gt;Die Entwickler werden am 2026/04/08 06:00 (UTC+8) Uhr eine Wartung zur Versionsaktualisierung durchführen.&lt;/p&gt;</description>
       <media:thumbnail url="https://upload-os-bbs.hoyolab.com/upload/2026/04/03/0/3d047cb3a0ca43c9cc1b1699e45e3db6_3834709967579474197.jpeg" />
     </item>
   </channel>
