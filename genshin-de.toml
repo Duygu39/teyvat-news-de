@@ -1,0 +1,7 @@
+language = "de-de"
+category_size = 25
+
+[genshin]
+title = "Genshin Impact – Neuigkeiten (Deutsch)"
+feed.atom.path = ".work/genshin.xml"
+feed.atom.url = "https://raw.githubusercontent.com/Duygu39/teyvat-news-de/main/genshin.xml"
