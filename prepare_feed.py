@@ -107,6 +107,9 @@ def article_link(value):
 def excerpt(text):
     text = re.sub(r"^(?:Hallo|Olah|Lieber|Liebe|Werter|Werte|Grüße)\s*,?\s+(?:liebe[rn]?\s+)?Reisende[rn]?[!~,.]*\s*", "", text, flags=re.I)
     text = text.strip(" -–")
+    section = re.search(r"\s+(?:[-–]\s*)?(?:Aktionszeitraum|Teilnahmebedingungen|Aktionsbelohnungen|Wunschzeit|Eventzeitraum|Aktionsdauer)\b", text, re.I)
+    if section and len(text[:section.start()].split()) >= 8 and text[:section.start()].rstrip().endswith((".", "!", "?")):
+        text = text[:section.start()].rstrip()
     parts = re.split(r"(?<=[.!?])\s+", text)
     selected = []
     for part in parts:
