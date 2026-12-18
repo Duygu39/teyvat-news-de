@@ -39,7 +39,8 @@ class ArticleHTML(HTMLParser):
         if tag == "img":
             a = dict(attrs)
             url = a.get("src") or a.get("data-src") or ""
-            if official_https(url) and url not in self.images:
+            if (official_https(url) and url not in self.images
+                and not re.search(r"divider_config|(?:^|/)(?:line_\d+|icon|avatar|separator|divider)(?:[._/]|$)", urlparse(url).path, re.I)):
                 self.images.append(url)
 
     def handle_endtag(self, tag):
@@ -53,7 +54,7 @@ class ArticleHTML(HTMLParser):
             self.text.append(data)
 
     def plain(self):
-        return " ".join("".join(self.text).split())
+        return " ".join(html.unescape("".join(self.text)).split())
 
 def as_html(element):
     if element is None:
@@ -132,7 +133,8 @@ def main():
         short = excerpt(body)
         if len(short) >= 70 and probability(short, "de") < 0.55:
             continue
-        image = next(iter(content.images + summary.images), "")
+        images = content.images + summary.images
+        image = next((u for u in images if "/upload/" in urlparse(u).path), next(iter(images), ""))
         candidates.append((date, link, title, short, image))
 
     unique = {}
