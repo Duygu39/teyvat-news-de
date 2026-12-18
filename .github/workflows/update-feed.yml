@@ -1,0 +1,48 @@
+name: German Genshin news
+
+on:
+  workflow_dispatch:
+  schedule:
+    - cron: '17,47 * * * *'
+  push:
+    branches: [main]
+    paths:
+      - genshin-de.toml
+      - prepare_feed.py
+      - .github/workflows/update-feed.yml
+
+permissions:
+  contents: write
+
+concurrency:
+  group: german-genshin-feed
+  cancel-in-progress: false
+
+jobs:
+  update:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - name: Install feed generator and language checker
+        run: python -m pip install hoyolab-rss-feeds==2.6.1 langdetect==1.0.9
+      - name: Fetch official German HoYoLAB news
+        run: |
+          mkdir -p .work
+          hoyolabrssfeeds -c genshin-de.toml
+      - name: Validate language, links and prepare short RSS items
+        run: python prepare_feed.py
+      - name: Publish only a validated feed
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add genshin.xml
+          if git diff --cached --quiet; then
+            echo "No new feed changes"
+          else
+            git commit -m "Update German Genshin news"
+            git push
+          fi
