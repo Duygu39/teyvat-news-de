@@ -1,28 +1,49 @@
-"""Validate genuine German HoYoLAB entries and publish a compact RSS feed."""
+"""Publish compact RSS with genuine German HoYoLAB text and designated covers."""
 import datetime as dt
 import email.utils
 import html
+import json
 import re
 import textwrap
 import xml.etree.ElementTree as ET
 from html.parser import HTMLParser
 from pathlib import Path
-from urllib.parse import urlparse
+from urllib.parse import urlparse, parse_qs, urlunparse
 from langdetect import DetectorFactory, detect_langs, LangDetectException
 
 DetectorFactory.seed = 0
-A = "{http://www.w3.org/2005/Atom}"
 M = "{http://search.yahoo.com/mrss/}"
+T = "{https://github.com/Duygu39/teyvat-news-de}"
 ET.register_namespace("media", M[1:-1])
-SELF = "https://raw.githubusercontent.com/Duygu39/teyvat-news-de/main/genshin.xml"
+ET.register_namespace("teyvat", T[1:-1])
 NOW = dt.datetime.now(dt.timezone.utc)
+# Verified official 7.3 Trailer artwork, 1200 x 675, no localized event text.
+# https://genshin.hoyoverse.com/en/news/detail/167646
+KEY_ART = {"7.3": "https://fastcdn.hoyoverse.com/content-v2/hk4e/167646/a191483fa70d17eec90b5b126717d504_5439607903165845821.jpg"}
+VERSION_RE = re.compile(r"\bVersion\s+(\d+\.\d+)\b", re.I)
+UPDATE_RE = re.compile(r"^Erläuterungen zur Aktualisierung auf Version\s+(\d+\.\d+)\b", re.I)
+TECH_RE = re.compile(r"Anleitung|Editor|Tutorial|Benutzeroberfläche|Problembehebung|Talent.Kolumne|Aufladezentrum", re.I)
 
-def official_https(url):
-    p = urlparse(url)
+def official_https(value):
+    p = urlparse(value)
     return p.scheme == "https" and any(
         p.hostname == host or (p.hostname or "").endswith("." + host)
         for host in ("hoyolab.com", "hoyoverse.com", "mihoyo.com")
     ) and not p.username and not p.password
+
+def image_url(value):
+    if not isinstance(value, str) or not official_https(value):
+        return ""
+    p = urlparse(value)
+    if re.search(r"divider_config|(?:^|/)(?:line_\d+|icon|avatar|separator|divider)(?:[._/]|$)", p.path, re.I):
+        return ""
+    if not re.search(r"\.(?:png|jpe?g|webp|gif)$", p.path, re.I):
+        return ""
+    # HoYoLAB's transform query can fail for direct links. Use the same
+    # original public file whenever the only query parameter is resizing.
+    if p.hostname == "upload-os-bbs.hoyolab.com" and set(parse_qs(p.query)) <= {"x-oss-process"}:
+        return urlunparse(p._replace(query="", fragment=""))
+    return value
 
 class ArticleHTML(HTMLParser):
     def __init__(self):
@@ -38,9 +59,8 @@ class ArticleHTML(HTMLParser):
             self.text.append(" ")
         if tag == "img":
             a = dict(attrs)
-            url = a.get("src") or a.get("data-src") or ""
-            if (official_https(url) and url not in self.images
-                and not re.search(r"divider_config|(?:^|/)(?:line_\d+|icon|avatar|separator|divider)(?:[._/]|$)", urlparse(url).path, re.I)):
+            url = image_url(a.get("src") or a.get("data-src") or "")
+            if url and url not in self.images:
                 self.images.append(url)
 
     def handle_endtag(self, tag):
@@ -56,14 +76,9 @@ class ArticleHTML(HTMLParser):
     def plain(self):
         return " ".join(html.unescape("".join(self.text)).split())
 
-def as_html(element):
-    if element is None:
-        return ""
-    return (element.text or "") + "".join(ET.tostring(child, encoding="unicode") for child in element)
-
 def parse_html(value):
     p = ArticleHTML()
-    p.feed(value)
+    p.feed(value or "")
     return p
 
 def probability(value, lang):
@@ -72,32 +87,37 @@ def probability(value, lang):
     except LangDetectException:
         return 0.0
 
-def article_date(entry):
-    for name in ("published", "updated"):
-        value = entry.findtext(A + name) or ""
-        try:
-            date = dt.datetime.fromisoformat(value.replace("Z", "+00:00"))
-            if date.tzinfo is not None:
-                return date.astimezone(dt.timezone.utc)
-        except ValueError:
-            pass
+def article_date(item):
+    value = item.get("date_published", "")
+    try:
+        date = dt.datetime.fromisoformat(value.replace("Z", "+00:00"))
+        if date.tzinfo is not None:
+            return date.astimezone(dt.timezone.utc)
+    except (ValueError, AttributeError):
+        pass
     return None
 
-def article_link(entry):
-    for link in entry.findall(A + "link"):
-        url = link.get("href", "")
-        p = urlparse(url)
-        if official_https(url) and link.get("rel", "alternate") == "alternate":
-            match = re.search(r"/article/(\d+)(?:/|$)", p.path)
-            if match:
-                return "https://www.hoyolab.com/article/" + match.group(1)
+def article_link(value):
+    if official_https(value):
+        match = re.search(r"/article/(\d+)(?:/|$)", urlparse(value).path)
+        if match:
+            return "https://www.hoyolab.com/article/" + match.group(1)
     return ""
 
 def excerpt(text):
-    # A short excerpt, not a copy of the complete article.
+    text = re.sub(r"^(?:Hallo|Olah|Lieber|Liebe|Werter|Werte|Grüße)\s*,?\s+(?:liebe[rn]?\s+)?Reisende[rn]?[!~,.]*\s*", "", text, flags=re.I)
+    text = text.strip(" -–")
+    parts = re.split(r"(?<=[.!?])\s+", text)
+    selected = []
+    for part in parts:
+        candidate = " ".join(selected + [part])
+        if len(candidate.split()) > 25 or len(candidate) > 240:
+            break
+        selected.append(part)
+    if selected and selected[-1].endswith((".", "!", "?")):
+        return " ".join(selected)
     words = text.split()
-    short = " ".join(words[:25])
-    short = textwrap.shorten(short, width=240, placeholder="…")
+    short = textwrap.shorten(" ".join(words[:25]), width=240, placeholder="…")
     if len(words) > 25 and not short.endswith("…"):
         short += "…"
     return short
@@ -108,19 +128,16 @@ def add(parent, tag, value, **attrs):
     return child
 
 def main():
-    source = ET.parse(".work/genshin.xml").getroot()
-    if source.tag != A + "feed":
-        raise SystemExit("Expected Atom from HoYoLAB generator")
-    lang = source.get("{http://www.w3.org/XML/1998/namespace}lang", "")
-    if lang and not lang.lower().startswith("de"):
-        raise SystemExit("Unexpected source language: " + lang)
+    source = json.loads(Path(".work/genshin.json").read_text(encoding="utf-8"))
+    if not str(source.get("language", "")).lower().startswith("de"):
+        raise SystemExit("Unexpected source language")
     candidates = []
-    for entry in source.findall(A + "entry"):
+    for entry in source.get("items", []):
         date = article_date(entry)
-        link = article_link(entry)
-        title = parse_html(as_html(entry.find(A + "title"))).plain()
-        content = parse_html(as_html(entry.find(A + "content")))
-        summary = parse_html(as_html(entry.find(A + "summary")))
+        link = article_link(entry.get("url", ""))
+        title = parse_html(entry.get("title", "")).plain()
+        content = parse_html(entry.get("content_html", ""))
+        summary = parse_html(entry.get("summary", ""))
         body = content.plain() or summary.plain()
         if not date or not link or not title or not body:
             continue
@@ -133,9 +150,12 @@ def main():
         short = excerpt(body)
         if len(short) >= 70 and probability(short, "de") < 0.55:
             continue
-        images = content.images + summary.images
-        image = next((u for u in images if "/upload/" in urlparse(u).path), next(iter(images), ""))
-        candidates.append((date, link, title, short, image))
+        # The JSON writer exposes the publisher's actual cover_list[0].
+        # Never choose an arbitrary inline screenshot instead of the cover.
+        cover = image_url(entry.get("image", ""))
+        if TECH_RE.search(title) and cover in content.images:
+            cover = ""
+        candidates.append((date, link, title, short, cover, body))
 
     unique = {}
     for item in sorted(candidates, reverse=True):
@@ -143,6 +163,20 @@ def main():
     items = list(unique.values())[:75]
     if len(items) < 3 or items[0][0] < NOW - dt.timedelta(days=21):
         raise SystemExit("Too few recent verified German articles; keeping previous feed")
+
+    # Learn future version artwork from named official version-update covers.
+    # This prevents an old 7.3 image from being used for later versions.
+    art = dict(KEY_ART)
+    releases = []
+    for date, link, title, short, cover, body in items:
+        match = UPDATE_RE.match(title)
+        if match:
+            version = match.group(1)
+            releases.append((date, version))
+            if cover:
+                art.setdefault(version, cover)
+    releases.sort(reverse=True)
+
     rss = ET.Element("rss", {"version": "2.0"})
     channel = ET.SubElement(rss, "channel")
     add(channel, "title", "Genshin Impact – Neuigkeiten (Deutsch)")
@@ -150,14 +184,31 @@ def main():
     add(channel, "description", "Kurze deutschsprachige Auszüge offizieller HoYoLAB-Meldungen.")
     add(channel, "language", "de-de")
     add(channel, "lastBuildDate", email.utils.format_datetime(items[0][0], usegmt=True))
-    for date, url, title, short, image in items:
+    cover_count = fallback_count = 0
+    for date, url, title, short, cover, body in items:
         item = ET.SubElement(channel, "item")
         add(item, "title", title)
-        add(item, "link", url)
+        # Keep the canonical GUID unchanged (deduplication), but open German.
+        add(item, "link", url + "?lang=de-de")
         add(item, "guid", url, isPermaLink="true")
         add(item, "pubDate", email.utils.format_datetime(date, usegmt=True))
+        add(item, T + "datum", date.strftime("%d.%m.%Y"))
         add(item, "author", "HoYoLAB")
-        image_html = '<img src="' + html.escape(image, quote=True) + '" alt="Artikelbild">' if image else ""
+        version_match = VERSION_RE.search(title + " " + body[:500])
+        version = version_match.group(1) if version_match else next(
+            (v for released, v in releases if released <= date), ""
+        )
+        image = cover or art.get(version, "")
+        if cover:
+            cover_count += 1
+            label = "Offizielles Artikelcover"
+        elif image:
+            fallback_count += 1
+            label = "Offizielles Versionsmotiv " + version
+        else:
+            label = ""
+        add(item, T + "bildquelle", label)
+        image_html = '<img src="' + html.escape(image, quote=True) + '" alt="' + html.escape(label, quote=True) + '">' if image else ""
         add(item, "description", image_html + "<p>" + html.escape(short) + "</p>")
         if image:
             ET.SubElement(item, M + "thumbnail", {"url": image})
@@ -166,7 +217,7 @@ def main():
     ET.ElementTree(rss).write(temp, encoding="utf-8", xml_declaration=True)
     ET.parse(temp)
     temp.replace("genshin.xml")
-    print(f"Published {len(items)} German entries; {sum(bool(x[4]) for x in items)} with official images.")
+    print(f"Published {len(items)} German entries; {cover_count} official covers; {fallback_count} matching version motifs; {len(items)-cover_count-fallback_count} intentionally without image.")
 
 if __name__ == "__main__":
     main()
