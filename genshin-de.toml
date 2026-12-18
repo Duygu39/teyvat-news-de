@@ -5,3 +5,4 @@ category_size = 25
 title = "Genshin Impact – Neuigkeiten (Deutsch)"
 feed.atom.path = ".work/genshin.xml"
 feed.atom.url = "https://raw.githubusercontent.com/Duygu39/teyvat-news-de/main/genshin.xml"
+feed.json.path = ".work/genshin.json"
