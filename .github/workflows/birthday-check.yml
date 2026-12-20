@@ -90,3 +90,19 @@ jobs:
               assert parsed.findtext("guid")==url
           print("PASS: live discovery, source identity, German, image, old posts blocked, RSS preview. No publication.")
           PY
+      - uses: actions/checkout@v4
+      - name: Test completed RSS integration without publishing
+        run: |
+          python3 birthday_feed.py --self-test
+          BEFORE=$(sha256sum genshin.xml)
+          python3 birthday_feed.py --preview
+          test "$BEFORE" = "$(sha256sum genshin.xml)"
+          test ! -e birthday_state.json
+          python3 - <<'PY'
+          import birthday_feed as b
+          for ref in b.REFS:
+              item=b.normalize(b.detail(ref))
+              assert item and item["id"]==ref and b.image_available(item["image"])
+              assert b.rss_item(item).findtext("guid")==b.canonical(ref)
+          print("PASS: module verified real official references and preview preserved production RSS unchanged.")
+          PY
