@@ -1,0 +1,92 @@
+name: Birthday source test - no publishing
+on:
+  push:
+    branches: [birthday-test]
+    paths: ['.github/workflows/birthday-check.yml']
+permissions:
+  contents: read
+jobs:
+  verify:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - name: Validate official German source without publishing
+        run: |
+          python3 - <<'PY'
+          import json
+          import re
+          import urllib.request
+          from datetime import datetime, timezone
+          from urllib.parse import urlsplit, urlencode
+          import xml.etree.ElementTree as ET
+          import html
+          import email.utils
+          
+          ACCOUNT = "1015537"
+          API = "https://bbs-api-os.hoyolab.com/community/post/wapi/"
+          REFS = {"47867686": "Layla", "47854048": "Neuvillette"}
+          TITLE = re.compile(r"([^,!?\r\n]{1,70}),\s*herzlichen Glückwunsch zum Geburtstag!", re.I)
+          HEADERS = {"X-Rpc-Language":"de-de","Origin":"https://www.hoyolab.com",
+                     "Referer":"https://www.hoyolab.com/","Accept":"application/json"}
+          def get(route, **params):
+              req = urllib.request.Request(API + route + "?" + urlencode(params), headers=HEADERS)
+              with urllib.request.urlopen(req, timeout=20) as response:
+                  obj = json.load(response)
+              if obj.get("retcode") != 0:
+                  raise RuntimeError(f"HoYoLAB {route}: status {obj.get('retcode')}")
+              return obj["data"]
+          def normalize(wrapper):
+              p, u = wrapper["post"], wrapper["user"]
+              match = TITLE.fullmatch(p["subject"].strip())
+              if not match or str(p["uid"]) != ACCOUNT or str(u["uid"]) != ACCOUNT:
+                  return None
+              if not u.get("certification", {}).get("type") or p.get("game_id") != 2 or p.get("is_deleted"):
+                  return None
+              if p.get("lang") != "de-de" or p.get("origin_lang") not in ("de-de", "", None):
+                  return None
+              identifier = str(p["post_id"])
+              if not identifier.isdecimal():
+                  return None
+              date = datetime.fromtimestamp(int(p["created_at"]), timezone.utc)
+              for pic in wrapper.get("image_list", []) + wrapper.get("cover_list", []):
+                  image = urlsplit(pic.get("url", ""))
+                  if image.scheme == "https" and image.netloc == "upload-os-bbs.hoyolab.com" and re.fullmatch(r"/upload/\d{4}/\d{2}/\d{2}/[\w-]+\.(?:png|jpe?g|webp)", image.path, re.I) and min(int(pic.get("width",0)), int(pic.get("height",0))) >= 500:
+                      return dict(id=identifier, date=date, title="🎂 "+p["subject"].strip(), character=match.group(1).strip(), image=image._replace(query="",fragment="").geturl())
+              return None
+          
+          cutoff = datetime.now(timezone.utc)
+          listing = get("userPost", uid=ACCOUNT, size=20, offset=0)["list"]
+          assert isinstance(listing,list) and listing, "Empty official source"
+          ids = {str(row["post"]["post_id"]) for row in listing}
+          print("Official profile fetched; posts:", len(ids))
+          assert set(REFS) <= ids, "Reference posts not discoverable from profile list"
+          accepted = []
+          for article, name in REFS.items():
+              wrapper = get("getPostFull", gids=2, post_id=article)["post"]
+              p, u = wrapper["post"], wrapper["user"]
+              print("SOURCE", article, "author", u.get("uid"), "post_author", p.get("uid"), "language", p.get("lang"), "original_language", p.get("origin_lang"), "game", p.get("game_id"), "created_at", p.get("created_at"), "classification", wrapper.get("classification",{}).get("name"))
+              item = normalize(wrapper)
+              assert item and item["id"] == article and item["character"] == name, "Reference rejected"
+              assert item["date"] < cutoff, "Reference must be historical"
+              # Direct official image, no arbitrary webpage screenshot.
+              with urllib.request.urlopen(urllib.request.Request(item["image"], headers={"User-Agent":"TeyvatNews RSS validation"}), timeout=20) as response:
+                  assert response.headers.get_content_type().startswith("image/"), "Invalid image"
+              assert normalize({**wrapper, "user":{**u,"uid":"123"}}) is None
+              assert normalize({**wrapper, "post":{**p,"lang":"en-us"}}) is None
+              assert normalize({**wrapper, "post":{**p,"subject":"Ein Fan-Art-Bild"}}) is None
+              accepted.append(item)
+              print("VERIFIED", item["title"], item["date"].isoformat(), item["image"])
+          # A fixed activation boundary rejects all historical references, independently of IDs.
+          seen = set(ids)
+          assert not [i for i in accepted if i["date"] > cutoff and i["id"] not in seen]
+          # Preview serialization matches the existing RSS fields, no actual file or Discord output.
+          for item in accepted:
+              e = ET.Element("item")
+              url = "https://www.hoyolab.com/article/" + item["id"]
+              for tag, value in (("title",item["title"]),("link",url+"?lang=de-de"),("guid",url),("pubDate",email.utils.format_datetime(item["date"],usegmt=True)),("author","HoYoLAB"),("description",'<img src="'+html.escape(item["image"],quote=True)+'"><p>Offizieller Geburtstagsgruß für '+html.escape(item["character"])+'</p>')):
+                  ET.SubElement(e,tag).text=value
+              ET.SubElement(e,"{http://search.yahoo.com/mrss/}thumbnail",{"url":item["image"]})
+              parsed=ET.fromstring(ET.tostring(e))
+              assert parsed.findtext("guid")==url
+          print("PASS: live discovery, source identity, German, image, old posts blocked, RSS preview. No publication.")
+          PY
