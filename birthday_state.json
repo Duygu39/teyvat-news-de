@@ -77,7 +77,17 @@
     "47854048",
     "47857299",
     "47867686",
-    "47882741"
+    "47882741",
+    "47893011",
+    "47893012"
   ],
-  "entries": {}
+  "entries": {
+    "47893011": {
+      "id": "47893011",
+      "date": "2026-12-21T04:00:02+00:00",
+      "title": "🎂 Dori, herzlichen Glückwunsch zum Geburtstag!",
+      "character": "Dori",
+      "image": "https://upload-os-bbs.hoyolab.com/upload/2026/12/20/6a5ed0c9a2c69dea9969c95d976b9231_5822992708889237321.png"
+    }
+  }
 }
