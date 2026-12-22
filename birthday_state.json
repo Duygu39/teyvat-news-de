@@ -79,7 +79,10 @@
     "47867686",
     "47882741",
     "47893011",
-    "47893012"
+    "47893012",
+    "47903287",
+    "47903288",
+    "47903316"
   ],
   "entries": {
     "47893011": {
@@ -88,6 +91,20 @@
       "title": "🎂 Dori, herzlichen Glückwunsch zum Geburtstag!",
       "character": "Dori",
       "image": "https://upload-os-bbs.hoyolab.com/upload/2026/12/20/6a5ed0c9a2c69dea9969c95d976b9231_5822992708889237321.png"
+    },
+    "47903288": {
+      "id": "47903288",
+      "date": "2026-12-22T04:00:02+00:00",
+      "title": "🎂 Gaming, herzlichen Glückwunsch zum Geburtstag!",
+      "character": "Gaming",
+      "image": "https://upload-os-bbs.hoyolab.com/upload/2026/12/22/a1fcf51e6462e421d897707552ffcfe7_5951150803652902486.png"
+    },
+    "47903287": {
+      "id": "47903287",
+      "date": "2026-12-22T04:00:02+00:00",
+      "title": "🎂 Anastasya, herzlichen Glückwunsch zum Geburtstag!",
+      "character": "Anastasya",
+      "image": "https://upload-os-bbs.hoyolab.com/upload/2026/12/22/a2032c5e3454aee70ca2e25d438134e4_4378888407889907253.png"
     }
   }
 }
