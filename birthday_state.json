@@ -83,7 +83,8 @@
     "47903287",
     "47903288",
     "47903316",
-    "47905815"
+    "47905815",
+    "47913648"
   ],
   "entries": {
     "47893011": {
@@ -106,6 +107,13 @@
       "title": "🎂 Anastasya, herzlichen Glückwunsch zum Geburtstag!",
       "character": "Anastasya",
       "image": "https://upload-os-bbs.hoyolab.com/upload/2026/12/22/a2032c5e3454aee70ca2e25d438134e4_4378888407889907253.png"
+    },
+    "47913648": {
+      "id": "47913648",
+      "date": "2026-12-23T04:00:04+00:00",
+      "title": "🎂 Illuga, herzlichen Glückwunsch zum Geburtstag!",
+      "character": "Illuga",
+      "image": "https://upload-os-bbs.hoyolab.com/upload/2026/12/23/5d15c790ce8353468b2ed8e838801bbb_4307956207919861036.png"
     }
   }
 }
