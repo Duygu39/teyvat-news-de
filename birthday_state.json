@@ -91,7 +91,14 @@
     "47979385",
     "47982213",
     "47989464",
-    "47991534"
+    "47991534",
+    "47999346",
+    "47999349",
+    "48001187",
+    "48001275",
+    "48001694",
+    "48002247",
+    "48002343"
   ],
   "entries": {
     "47893011": {
@@ -128,6 +135,13 @@
       "title": "🎂 Tighnari, alles Gute zum Geburtstag!",
       "character": "Tighnari",
       "image": "https://upload-os-bbs.hoyolab.com/upload/2026/12/29/c31be0cf9aa930806e233bf9cc0ed14f_8749762510050989057.png"
+    },
+    "47999346": {
+      "id": "47999346",
+      "date": "2026-12-31T04:00:05+00:00",
+      "title": "🎂 Zhongli, herzlichen Glückwunsch zum Geburtstag!",
+      "character": "Zhongli",
+      "image": "https://upload-os-bbs.hoyolab.com/upload/2026/12/31/7ccdff19a47c176072c692f5fe34bf48_7027478994041052933.png"
     }
   }
 }
